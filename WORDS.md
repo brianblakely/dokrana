@@ -4,7 +4,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 
 ## Scope & Design Principles
 
-- **Parts of speech:** Strictly **Nouns (916)**, **Verbs (395)**, and **Adjectives (189)** — excluding pronouns, prepositions, conjunctions, articles, adverbs, and proper names.
+- **Parts of speech:** Strictly **Nouns (906)**, **Verbs (395)**, and **Adjectives (199)** — excluding pronouns, prepositions, conjunctions, articles, adverbs, and proper names.
 - **Reading goals & cross-referenced corpora:**
   - **Torah (Genesis–Deuteronomy):** Cross-referenced with *STEPBible TAHOT/TBESH* (Westminster Leningrad Codex) so high-frequency Torah roots and **all Levitical sacrifices, offerings, and sanctuary terms** (Domain 10: `קׇרְבָּן`, `עֹלָה`, `מִנְחָה`, `שֶׁלֶם`, `חַטָּאת`, `אָשָׁם`, `נֶסֶךְ`, `תְּרוּמָה`, `תְּנוּפָה`, `אִשֶּׁה`, `אַזְכָּרָה`, `כִּפֻּרִים`, etc.) are fully represented.
   - **Classical Greek & Roman Texts:** Cross-referenced with the *Dickinson College Commentaries (DCC)* Core Greek and Core Latin frequency lists, covering polis/republic governance, law, warfare, philosophy, rhetoric, and classical virtues (Domains 11–13).
@@ -54,7 +54,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 13 | set | V | poser | statuō | ἵστημι (στήνω) | שָׁת | שָׂם | זעצן | setzen | porre | ставить | qurmaq |
 | 14 | keep | V | garder | servō | φυλάττω (κρατώ) | שָׁמַר | נְטַר | באַהאַלטן | behalten | tenere | хранить | saxlamaq |
 | 15 | hold | V | tenir | teneō | κατέχω (κρατάω) | אָחַז | אֲחַד | האַלטן | halten | tenere | держать | tutmaq |
-| 16 | grasp | V | saisir | comprehendō | λαμβάνομαι (αρπάζω) | תָּפַשׂ | תְּפַס | כאַפּן | ergreifen | afferrare | хватать | qapmaq |
+| 16 | possess (inherit) | V | posséder | possideō | κτάομαι (κατέχω) | יָרַשׁ | יְרֵת | פאַרמאָגן | besitzen | possedere | владеть | sahib olmaq |
 | 17 | release | V | relâcher | līberō | ἀφίημι (αφήνω) | שִׁלַּח | שְׁבַק | אָפּלאָזן | loslassen | rilasciare | отпускать | buraxmaq |
 | 18 | find | V | trouver | inveniō | εὑρίσκω (βρίσκω) | מָצָא | אַשְׁכַּח | געפֿינען | finden | trovare | находить | tapmaq |
 | 19 | seek | V | chercher | quaerō | ζητέω (ζητώ) | בִּקֵּשׁ | בְּעָא | זוכן | suchen | cercare | искать | axtarmaq |
@@ -97,14 +97,14 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 56 | use | V | utiliser | ūtor | χράομαι (χρησιμοποιώ) | הִשְׁתַּמֵּשׁ | אִשְׁתַּמַּשׁ | ניצן | benutzen | usare | использовать | istifadə etmək |
 | 57 | need | V | avoir besoin | egeō | δέομαι (χρειάζομαι) | צָרַךְ | צְרִיךְ | דאַרפֿן | brauchen | avere bisogno | нуждаться | ehtiyac duymaq |
 | 58 | lack | V | manquer | careō | ἀπορέω (στερούμαι) | חָסַר | חֲסַר | פֿעלן | mangeln | mancare | недоставать | çatışmamaq |
-| 59 | suffice | V | suffire | sufficiō | ἀρκέω (αρκώ) | סָפַק | סְפַק | קלעקן | genügen | bastare | хватать | kifayət etmək |
+| 59 | be able (can) | V | pouvoir | possum | δύναμαι (μπορώ) | יָכֹל | יְכִל | קענען | können | potere | мочь | bacarmaq |
 | 60 | seem | V | sembler | videor | δοκέω (φαίνομαι) | נִרְאָה | אִתְחֲזִי | אויסזען | scheinen | sembrare | казаться | görünmək |
 | 61 | appear | V | apparaître | appāreō | φαίνομαι (εμφανίζομαι) | הוֹפִיעַ | אִתְגְּלִי | באַווײַזן זיך | erscheinen | apparire | появляться | peyda olmaq |
 | 62 | hide | V | cacher | cēlō | κρύπτω (κρύβω) | הִסְתִּיר | טְמַר | באַהאַלטן | verbergen | nascondere | прятать | gizlətmək |
 | 63 | reveal | V | révéler | revēlō | ἀποκαλύπτω (αποκαλύπτω) | גִּלָּה | גְּלָא | אַנטפּלעקן | enthüllen | rivelare | открывать | aşkar etmək |
 | 64 | show | V | montrer | mōnstrō | δείκνυμι (δείχνω) | הֶרְאָה | אַחְוִי | ווײַזן | zeigen | mostrare | показывать | göstərmək |
 | 65 | cover | V | couvrir | tegō | καλύπτω (καλύπτω) | כִּסָּה | חֲפָא | צודעקן | bedecken | coprire | покрывать | örtmək |
-| 66 | uncover | V | découvrir | dētegō | ἀνακαλύπτω (ξεσκεπάζω) | גִּלָּה | גְּלָא | אויפֿדעקן | aufdecken | scoprire | раскрывать | açmaq |
+| 66 | obtain | V | obtenir | cōnsequor | τυγχάνω (πετυχαίνω) | הִשִּׂיג | קְנָא | באַקומען | erhalten | ottenere | получать | əldə etmək |
 | 67 | happen | V | arriver | accidō | συμβαίνω (συμβαίνω) | קָרָה | אִירַע | פּאַסירן | geschehen | accadere | случаться | baş vermək |
 | 68 | cause | V | causer | efficiō | παρέχω (προκαλώ) | גָּרַם | גְּרַם | פֿאַראורזאַכן | verursachen | causare | вызывать | səbəb olmaq |
 | 69 | allow | V | permettre | sinō | ἐάω (επιτρέπω) | הִנִּיחַ | שְׁבַק | דערלויבן | erlauben | permettere | позволять | icazə vermək |
@@ -116,7 +116,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 75 | prepare | V | préparer | parō | παρασκευάζω (ετοιμάζω) | הֵכִין | אַתְקֵן | צוגרייטן | vorbereiten | preparare | готовить | hazırlamaq |
 | 76 | wait | V | attendre | exspectō | περιμένω (περιμένω) | חִכָּה | אוֹרִיךְ | וואַרטן | warten | aspettare | ждать | gözləmək |
 | 77 | hurry | V | se dépêcher | festīnō | σπεύδω (βιάζομαι) | מִהֵר | אוֹחִי | אײַלן זיך | eilen | affrettarsi | спешить | tələsmək |
-| 78 | delay | V | retarder | moror | βραδύνω (καθυστερώ) | אֵחַר | אַוְחַר | פֿאַרהאַלטן | verzögern | ritardare | задерживать | gecikdirmək |
+| 78 | stop | V | arrêter | dēsinō | παύω (σταματώ) | חָדַל | פְּסַק | אויפהערן | aufhören | fermare | останавливать | dayandırmaq |
 | 79 | rest | V | se reposer | quiēscō | ἀναπαύομαι (ξεκουράζομαι) | נָח | נָח | רוען | ruhen | riposare | отдыхать | dincəlmək |
 | 80 | work | V | travailler | labōrō | ἐργάζομαι (δουλεύω) | עָבַד | פְּלַח | אַרבעטן | arbeiten | lavorare | работать | işləmək |
 | 81 | serve | V | servir | serviō | δουλεύω (υπηρετώ) | שֵׁרֵת | שַׁמֵּשׁ | דינען | dienen | servire | служить | xidmət etmək |
@@ -125,20 +125,20 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 84 | save | V | sauver | servō | σῴζω (σώζω) | הוֹשִׁיעַ | פְּרַק | ראַטעווען | retten | salvare | спасать | xilas etmək |
 | 85 | protect | V | protéger | prōtegō | ἀμύνω (προστατεύω) | גָּנַן | אַגֵּן | באַשיצן | schützen | proteggere | защищать | qorumaq |
 | 86 | care | V | soigner | cūrō | φροντίζω (φροντίζω) | דָּאַג | יְצַף | זאָרגן | sorgen | curare | заботиться | qayğı göstərmək |
-| 87 | neglect | V | négliger | neglegō | ἀμελέω (παραμελώ) | זָנַח | אַהְמִי | פֿאַרנאַכלעסיקן | vernachlässigen | trascurare | пренебрегать | laqeyd yanaşmaq |
-| 88 | fix | V | réparer | reficiō | ἐπισκευάζω (φτιάχνω) | תִּקֵּן | תַּקֵּן | פֿאַרריכטן | reparieren | riparare | чинить | təmir etmək |
-| 89 | mend | V | raccommoder | sarciō | ἀκέομαι (μπαλώνω) | רָפָא | אַסִּי | לאַטן | flicken | rammendare | латать | yamamaq |
-| 90 | mix | V | mélanger | misceō | μείγνυμι (ανακατεύω) | עֵרֵב | עֲרַב | מישן | mischen | mescolare | смешивать | qarışdırmaq |
+| 87 | must (ought) | V | devoir | dēbeō | δεῖ (πρέπει) | חָיַב | חַיָּב | מוזן | müssen | dovere | быть должным | məcbur olmaq |
+| 88 | appoint (muster) | V | nommer | cōnstituō | τάσσω (διορίζω) | פָּקַד | מַנִּי | באַשטימען | ernennen | nominare | назначать | təyin etmək |
+| 89 | want (wish) | V | vouloir | volō | βούλομαι (θέλω) | רָצָה | צְבָא | וועלן | wollen | volere | хотеть | istəmək |
+| 90 | be present | V | être présent | adsum | πάρειμι (είμαι παρών) | נָכַח | קָאֵם | אָנוועזנד זיין | anwesend sein | essere presente | присутствовать | iştirak etmək |
 | 91 | pour | V | verser | fundō | χέω (χύνω) | שָׁפַךְ | אֲשַׁד | גיסן | gießen | versare | лить | tökmək |
-| 92 | draw (water) | V | puiser | hauriō | ἀντλέω (αντλώ) | שָׁאַב | דְּלָא | שעפּן | schöpfen | attingere | черпать | çəkmək |
+| 92 | be accustomed | V | avoir l'habitude | soleō | ἔθω (συνηθίζω) | לָמַד | רְגִיל | געוווינט זיין | pflegen | solere | привыкать | adət etmək |
 | 93 | weigh | V | peser | pendō | ἵστημι (ζυγίζω) | שָׁקַל | תְּקַל | וועגן | wiegen | pesare | взвешивать | çəkmək |
 | 94 | measure | V | mesurer | mētior | μετρέω (μετρώ) | מָדַד | מְשַׁח | מעסטן | messen | misurare | измерять | ölçmək |
 | 95 | count | V | compter | numerō | ἀριθμέω (μετράω) | סָפַר | מְנָא | ציילן | zählen | contare | считать | saymaq |
 | 96 | add | V | ajouter | addō | προστίθημι (προσθέτω) | הוֹסִיף | אוֹסִיף | צוגעבן | hinzufügen | aggiungere | добавлять | əlavə etmək |
 | 97 | remove | V | enlever | removeō | ἀφαιρέω (αφαιρώ) | הֵסִיר | אַעְדִּי | אַראָפּנעמען | entfernen | rimuovere | удалять | çıxarmaq |
-| 98 | replace | V | remplacer | substituō | ἀντικαθίστημι (αντικαθιστώ) | הֶחֱלִיף | חַלֵּף | פֿאַרבײַטן | ersetzen | sostituire | заменять | əvəz etmək |
+| 98 | give back | V | rendre | reddō | ἀποδίδωμι (επιστρέφω) | הֵשִׁיב | אֲתִיב | צוריקגעבן | zurückgeben | restituire | возвращать | qaytarmaq |
 | 99 | share | V | partager | partior | μερίζω (μοιράζομαι) | חָלַק | פְּלַג | טיילן זיך | teilen | condividere | делиться | bölüşmək |
-| 100 | belong | V | appartenir | pertineō | προσήκω (ανήκω) | שַׁיָּךְ | שְׁיַךְ | געהערן | gehören | appartenere | принадлежать | məxsus olmaq |
+| 100 | be permitted | V | être permis | licet | ἔξεστι (επιτρέπεται) | הֻתַּר | שְׁרֵי | מעגן | dürfen | essere permesso | разрешаться | icazəli olmaq |
 
 ## 2. Motion, Space & Physical Action
 
@@ -174,7 +174,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 128 | swim | V | nager | natō | νέω (κολυμπώ) | שָׂחָה | סְחָא | שווימען | schwimmen | nuotare | плавать | üzmək |
 | 129 | fly | V | voler | volō | πέτομαι (πετώ) | עָף | פְּרַח | פֿליִען | fliegen | volare | летать | uçmaq |
 | 130 | jump | V | sauter | saliō | ἅλλομαι (πηδώ) | קָפַץ | קְפַץ | שפּרינגען | springen | saltare | прыгать | tullanmaq |
-| 131 | creep | V | ramper | rēpō | ἕρπω (έρπω) | רָמַשׂ | רְחַשׁ | קריכן | kriechen | strisciare | ползать | sürünmək |
+| 131 | move | V | bouger | moveō | κινέω (κινώ) | נוּעַ | זָע | רוקן | bewegen | muovere | двигать | hərəkət etmək |
 | 132 | kneel | V | s'agenouiller | genū flectō | γονυπετέω (γονατίζω) | כָּרַע | בְּרַךְ | קניִען | knien | inginocchiarsi | преклонить колени | diz çökmək |
 | 133 | bow | V | s'incliner | inclīnō | προσκυνέω (υποκλίνομαι) | הִשְׁתַּחֲוָה | סְגֵד | בויגן זיך | sich verbeugen | inchinarsi | кланяться | baş əymək |
 | 134 | stretch | V | étirer | extendō | τείνω (τεντώνω) | נָטָה | פְּשַׁט | אויסשטרעקן | strecken | allungare | тянуть | uzatmaq |
@@ -192,23 +192,23 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 146 | strike | V | frapper | feriō | τύπτω (χτυπώ) | הִכָּה | מְחָא | שלאָגן | schlagen | colpire | ударять | vurmaq |
 | 147 | hit | V | heurter | percutiō | παίω (χτυπώ) | נָגַף | נְקַשׁ | טרעפֿן | treffen | battere | бить | zərbə vurmaq |
 | 148 | beat | V | battre | verberō | δέρω (δέρνω) | חָבַט | חֲבַט | קלאַפּן | prügeln | picchiare | избивать | döymək |
-| 149 | kick | V | donner un coup de pied | calcitrō | λακτίζω (κλωτσώ) | בָּעַט | בְּעַט | קאָפּען | treten | calciare | пинать | təpikləmək |
-| 150 | bite | V | mordre | mordeō | δάκνω (δαγκώνω) | נָשַׁךְ | נְכַת | בײַסן | beißen | mordere | кусать | dişləmək |
+| 149 | approach | V | approcher | appropinquō | προσέρχομαι (πλησιάζω) | נָגַשׁ | קְרֵב | דערנענטערן זיך | sich nähern | avvicinarsi | приближаться | yaxınlaşmaq |
+| 150 | meet | V | rencontrer | occurrō | ἀπαντάω (συναντώ) | פָּגַשׁ | עֲרַע | טרעפן | treffen | incontrare | встречать | görüşmək |
 | 151 | touch | V | toucher | tangō | ἅπτομαι (αγγίζω) | נָגַע | קְרַב | אָנרירן | berühren | toccare | трогать | toxunmaq |
-| 152 | rub | V | frotter | fricō | τρίβω (τρίβω) | מָרַק | שְׁחַק | רײַבן | reiben | strofinare | тереть | sürtmək |
+| 152 | turn aside | V | détourner | dēvertō | ἐκτρέπω (παρεκκλίνω) | סוּר | סְטָא | אָפּקערן זיך | abbiegen | deviare | сворачивать | kənara çəkilmək |
 | 153 | press | V | presser | premō | πιέζω (πιέζω) | לָחַץ | דְּחַק | דריקן | pressen | premere | давить | basmaq |
-| 154 | squeeze | V | serrer | exprimō | σφίγγω (σφίγγω) | סָחַט | עֲצַר | קוועטשן | ausdrücken | spremere | сжимать | sıxmaq |
+| 154 | drive (ride) | V | conduire | vehō | ἐλαύνω (οδηγώ) | רָכַב | דְּבַר | פאָרן | fahren | guidare | ехать | sürmək |
 | 155 | shake | V | secouer | quatiō | σείω (κουνώ) | נִעֵר | נְעַר | טרייסלען | schütteln | scuotere | трясти | silkələmək |
 | 156 | roll | V | rouler | volvō | κυλίνδω (κυλώ) | גָּלַל | גַּלֵּל | קײַקלען | rollen | rotolare | катать | yuvarlamaq |
 | 157 | dig | V | creuser | fodiō | ὀρύττω (σκάβω) | חָפַר | חֲפַר | גראָבן | graben | scavare | копать | qazmaq |
 | 158 | bury | V | enterrer | sepeliō | θάπτω (θάβω) | קָבַר | קְבַר | באַגראָבן | begraben | seppellire | хоронить | basdırmaq |
 | 159 | plant | V | planter | serō | φυτεύω (φυτεύω) | נָטַע | נְצַב | פֿלאַנצן | pflanzen | piantare | сажать | əkmək |
-| 160 | pluck | V | cueillir | carpō | τίλλω (μαδάω) | קָטַף | קְטַף | רייסן | pflücken | cogliere | срывать | qoparmaq |
+| 160 | exalt | V | exalter | extollō | ὑψόω (υψώνω) | רוּם | רְוֵם | דערהייבן | erhöhen | esaltare | возвышать | ucaltmaq |
 | 161 | wash | V | laver | lavō | πλύνω (πλένω) | רָחַץ | רְחַץ | וואַשן | waschen | lavare | мыть | yumaq |
 | 162 | bathe | V | se baigner | lavor | λούομαι (λούζομαι) | טָבַל | סְחָא | באָדן זיך | baden | fare il bagno | купаться | çimmək |
 | 163 | wipe | V | essuyer | tergeō | ἀπομάττω (σκουπίζω) | מָחָה | מְחָא | ווישן | wischen | asciugare | вытирать | silmək |
 | 164 | clean | V | nettoyer | pūrgō | καθαίρω (καθαρίζω) | טִהֵר | דַּכִּי | רייניקן | reinigen | pulire | чистить | təmizləmək |
-| 165 | sweep | V | balayer | verrō | σαρόω (σκουπίζω) | טִאטֵא | כַּנֵּשׁ | קערן | fegen | spazzare | мести | süpürmək |
+| 165 | wash (garments) | V | laver | lavō | πλύνω (πλένω) | כָּבַס | חֲוַר | וואַשן | waschen | lavare | стирать | yumaq |
 | 166 | burn | V | brûler | ūrō | καίω (καίω) | שָׂרַף | יְקַד | ברענען | brennen | bruciare | жечь | yandırmaq |
 | 167 | kindle | V | allumer | accendō | ἅπτω (ανάβω) | הִצִּית | אַדְלֵק | אָנצינדן | anzünden | accendere | разжигать | alışdırmaq |
 | 168 | extinguish | V | éteindre | exstinguō | σβέννυμι (σβήνω) | כִּבָּה | כַּבִּי | לעשן | löschen | spegnere | тушить | söndürmək |
@@ -239,8 +239,8 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 193 | step | N | pas | passus | βῆμα (βήμα) | צַעַד | פְּסִיעֲתָא | טריט | Schritt | passo | шаг | addım |
 | 194 | track | N | trace | vestīgium | ἴχνος (ίχνος) | עָקֵב | עִקְּבָא | שפּור | Spur | traccia | след | iz |
 | 195 | journey | N | voyage | iter | πορεία (ταξίδι) | מַסָּע | מַטְלָנָא | נסיעה | Reise | viaggio | путешествие | səfər |
-| 196 | arrival | N | arrivée | adventus | ἄφιξις (άφιξη) | בִּיאָה | מֵיתָיָא | אָנקום | Ankunft | arrivo | прибытие | gəliş |
-| 197 | departure | N | départ | discessus | ἀναχώρησις (αναχώρηση) | יְצִיאָה | מַפְּקָנָא | אָפּפֿאָר | Abreise | partenza | отъезд | gediş |
+| 196 | part (share) | N | part | pars | μέρος (μέρος) | חֵלֶק | חֻלָּקָא | טייל | Teil | parte | часть | hissə |
+| 197 | thing (affair) | N | chose | rēs | πρᾶγμα (πράγμα) | דָּבָר | מִלְּתָא | זאַך | Sache | cosa | вещь | şey |
 | 198 | flight | N | fuite | fuga | φυγή (φυγή) | מָנוֹס | עֲרוּקְיָא | פֿלוכט | Flucht | fuga | бегство | qaçış |
 | 199 | movement | N | mouvement | mōtus | κίνησις (κίνηση) | תְּנוּעָה | נִיעוּעָא | באַוועגונג | Bewegung | movimento | движение | hərəkət |
 | 200 | rest | N | repos | quiēs | ἀνάπαυσις (ανάπαυση) | מְנוּחָה | נְיָחָא | רו | Ruhe | riposo | покой | istirahət |
@@ -252,7 +252,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 201 | see | V | voir | videō | ὁράω (βλέπω) | רָאָה | חֲזָא | זען | sehen | vedere | видеть | görmək |
 | 202 | look | V | regarder | spectō | βλέπω (κοιτάζω) | הִבִּיט | אִסְתַּכַּל | קוקן | schauen | guardare | смотреть | baxmaq |
 | 203 | watch | V | observer | observō | τηρέω (παρακολουθώ) | שָׁמַר | נְטַר | באַאָבאַכטן | beobachten | osservare | наблюдать | izləmək |
-| 204 | gaze | V | contempler | tueor | θεάομαι (ατενίζω) | חָזָה | חָר | שטאַרן | starren | fissare | пристально смотреть | zillənmək |
+| 204 | visit | V | visiter | vīsō | ἐπισκέπτομαι (επισκέπτομαι) | בִּקֵּר | סְעַר | באַזוכן | besuchen | visitare | посещать | ziyarət etmək |
 | 205 | notice | V | remarquer | animadvertō | αἰσθάνομαι (παρατηρώ) | הִבְחִין | אַרְגִּישׁ | באַמערקן | bemerken | notare | замечать | sezmək |
 | 206 | hear | V | entendre | audiō | ἀκούω (ακούω) | שָׁמַע | שְׁמַע | הערן | hören | udire | слышать | eşitmək |
 | 207 | listen | V | écouter | auscultō | ἀκροάομαι (ακούω προσεκτικά) | הֶאֱזִין | אַצִּית | צוהערן זיך | zuhören | ascoltare | слушать | dinləmək |
@@ -287,7 +287,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 236 | name | V | nommer | nōminō | ὀνομάζω (ονομάζω) | כִּנָּה | כַּנִּי | אָנרופֿן | nennen | nominare | называть | adlandırmaq |
 | 237 | shout | V | crier | clāmō | βοάω (φωνάζω) | צָעַק | צְוַח | שרײַען | schreien | gridare | кричать | qışqırmaq |
 | 238 | cry out | V | s'écrier | exclāmō | κράζω (κραυγάζω) | זָעַק | זְעַק | אויסשרײַען | aufschreien | esclamare | вопить | fəryad etmək |
-| 239 | whisper | V | chuchoter | susurrō | ψιθυρίζω (ψιθυρίζω) | לָחַשׁ | לְחַשׁ | שעפּטשען | flüstern | sussurrare | шептать | pıçıldamaq |
+| 239 | suggest | V | suggérer | suādeō | ὑποτίθημι (προτείνω) | הִצִּיעַ | מְלַךְ | פאָרלייגן | vorschlagen | suggerire | предлагать | təklif etmək |
 | 240 | sing | V | chanter | canō | ᾄδω (τραγουδώ) | שָׁר | שַׁבַּח | זינגען | singen | cantare | петь | oxumaq |
 | 241 | praise | V | louer | laudō | ἐπαινέω (επαινώ) | הִלֵּל | שַׁבַּח | לויבן | loben | lodare | хвалить | tərifləmək |
 | 242 | blame | V | blâmer | culpō | μέμφομαι (κατηγορώ) | הֶאֱשִׁים | חַיֵּיב | באַשולדיקן | tadeln | biasimare | обвинять | günahlandırmaq |
@@ -334,18 +334,18 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 283 | question | N | question | quaestiō | ἐρώτημα (ερώτηση) | שְׁאֵלָה | שְׁאֵילְתָא | פֿראַגע | Frage | domanda | вопрос | sual |
 | 284 | answer | N | réponse | respōnsum | ἀπόκρισις (απάντηση) | מַעֲנֶה | פִּתְגָם | ענטפֿער | Antwort | risposta | ответ | cavab |
 | 285 | news | N | nouvelles | nūntius | ἀγγελία (νέα) | שְׁמוּעָה | בְּסוֹרְתָא | נײַעס | Nachricht | notizie | новости | xəbər |
-| 286 | rumor | N | rumeur | rūmor | φήμη (φήμη) | שֶׁמַע | טִיבָא | קלאַנג | Gerücht | diceria | слух | şayiə |
+| 286 | example | N | exemple | exemplum | παράδειγμα (παράδειγμα) | דֻּגְמָה | מַתְלָא | ביישפּיל | Beispiel | esempio | пример | nümunə |
 | 287 | message | N | message | nūntium | ἀγγελία (μήνυμα) | דָּבָר | שְׁלִיחוּתָא | אָנזאָג | Botschaft | messaggio | сообщение | mesaj |
 | 288 | letter | N | lettre | epistula | ἐπιστολή (γράμμα) | אִגֶּרֶת | אִגְּרָא | בריוו | Brief | lettera | письмо | məktub |
 | 289 | sign | N | signe | sīgnum | σημεῖον (σημάδι) | אוֹת | אָת | צייכן | Zeichen | segno | знак | işarə |
 | 290 | symbol | N | symbole | symbolum | σύμβολον (σύμβολο) | סֵמֶל | סִימָנָא | סימבאָל | Symbol | simbolo | символ | simvol |
 | 291 | secret | N | secret | sēcrētum | ἀπόρρητον (μυστικό) | סוֹד | רָז | סוד | Geheimnis | segreto | тайна | sirr |
-| 292 | riddle | N | énigme | aenigma | αἴνιγμα (αίνιγμα) | חִידָה | אֲחִידָא | רעטעניש | Rätsel | indovinello | загадка | tapmaca |
+| 292 | problem | N | problème | quaestiō | πρόβλημα (πρόβλημα) | בְּעָיָה | קֻשְׁיָא | פּראָבלעם | Problem | problema | проблема | problem |
 | 293 | proverb | N | proverbe | prōverbium | παροιμία (παροιμία) | מָשָׁל | מַתְלָא | שפּריכוואָרט | Sprichwort | proverbio | пословица | atalar sözü |
-| 294 | fable | N | fable | fābula | μῦθος (μύθος) | מָשָׁל | מַתְלָא | משל | Fabel | favola | басня | təmsil |
-| 295 | witness (act) | N | témoignage | testimōnium | μαρτυρία (μαρτυρία) | עֵדוּת | סָהֲדוּתָא | עדות | Zeugnis | testimonianza | свидетельство | şahidlik |
+| 294 | manner | N | manière | modus | τρόπος (τρόπος) | דֶּרֶךְ | אוֹרְחָא | אופן | Weise | modo | способ | üsul |
+| 295 | result | N | résultat | ēventus | ἀποτέλεσμα (αποτέλεσμα) | תּוֹצָאָה | סוֹפָא | רעזולטאַט | Ergebnis | risultato | результат | nəticə |
 | 296 | visible | Adj | visible | vīsibilis | ὁρατός (ορατός) | נִרְאֶה | מִתְחֲזֵי | זעיק | sichtbar | visibile | видимый | görünən |
-| 297 | audible | Adj | audible | audībilis | ἀκουστός (ακουστός) | נִשְׁמָע | מִשְׁתְּמַע | הערבאַר | hörbar | udibile | слышимый | eşidilən |
+| 297 | important | Adj | important | gravis | σπουδαῖος (σημαντικός) | חָשׁוּב | חֲשִׁיב | וויכטיק | wichtig | importante | важный | vacib |
 | 298 | clear | Adj | clair | clārus | σαφής (σαφής) | בָּרוּר | בְּרִיר | קלאָר | klar | chiaro | ясный | aydın |
 | 299 | obscure | Adj | obscur | obscūrus | ἀσαφής (ασαφής) | סָתוּם | סְתִים | אומקלאָר | unklar | oscuro | неясный | qaranlıq |
 | 300 | silent | Adj | silencieux | tacitus | σιωπηλός (σιωπηλός) | דּוֹמֵם | שְׁתִיק | שטיל | still | silenzioso | молчаливый | səssiz |
@@ -359,7 +359,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 303 | face | N | visage | faciēs | πρόσωπον (πρόσωπο) | פָּנִים | אַנְפִּין | פּנים | Gesicht | viso | лицо | üz |
 | 304 | forehead | N | front | frōns | μέτωπον (μέτωπο) | מֵצַח | מִצְחָא | שטערן | Stirn | fronte | лоб | alın |
 | 305 | eye | N | œil | oculus | ὀφθαλμός (μάτι) | עַיִן | עֵינָא | אויג | Auge | occhio | глаз | göz |
-| 306 | eyebrow | N | sourcil | supercilium | ὀφρῦς (φρύδι) | גַּבָּה | גְּבִינָא | ברעם | Augenbraue | sopracciglio | бровь | qaş |
+| 306 | expression (face) | N | expression | vultus | πρόσωπον (έκφραση) | פָּנִים | אַפַּיָּא | אויסדרוק | Ausdruck | espressione | выражение | ifadə |
 | 307 | ear | N | oreille | auris | οὖς (αυτί) | אֹזֶן | אוּדְנָא | אויער | Ohr | orecchio | ухо | qulaq |
 | 308 | nose | N | nez | nāsus | ῥίς (μύτη) | אַף | אַנְפָּא | נאָז | Nase | naso | нос | burun |
 | 309 | cheek | N | joue | gena | παρειά (μάγουλο) | לְחִי | לִסְתָּא | באַק | Wange | guancia | щека | yanaq |
@@ -367,17 +367,17 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 311 | lip | N | lèvre | labium | χεῖλος (χείλος) | שָׂפָה | סִפְתָא | ליפּ | Lippe | labbro | губа | dodaq |
 | 312 | tongue | N | langue | lingua | γλῶττα (γλώσσα) | לָשׁוֹן | לִשָּׁנָא | צונג | Zunge | lingua | язык | dil |
 | 313 | tooth | N | dent | dēns | ὀδούς (δόντι) | שֵׁן | שִׁנָּא | צאָן | Zahn | dente | зуб | diş |
-| 314 | chin | N | menton | mentum | γένειον (πηγούνι) | סַנְטֵר | סַנְטֵרָא | גאָמבע | Kinn | mento | подбородок | çənə |
+| 314 | nakedness | N | nudité | nūditās | γυμνότης (γύμνια) | עֶרְוָה | עֶרְיָא | נאַקעטקייט | Nacktheit | nudità | нагота | çılpaqlıq |
 | 315 | beard | N | barbe | barba | πώγων (γένι) | זָקָן | דִּקְנָא | באָרד | Bart | barba | борода | saqqal |
 | 316 | neck | N | cou | collum | τράχηλος (λαιμός) | צַוָּאר | צַוְּרָא | האַלדז | Hals | collo | шея | boyun |
 | 317 | throat | N | gorge | guttur | λάρυγξ (λαρύγγι) | גָּרוֹן | גְּרוֹנָא | גאָרגל | Kehle | gola | горло | boğaz |
 | 318 | shoulder | N | épaule | umerus | ὦμος (ώμος) | כָּתֵף | כַּתְפָּא | אַקסל | Schulter | spalla | плечо | çiyin |
 | 319 | arm | N | bras | bracchium | βραχίων (βραχίονας) | זְרוֹעַ | דְּרָעָא | אָרעם | Arm | braccio | рука | qol |
-| 320 | elbow | N | coude | cubitus | ἀγκών (αγκώνας) | אַמָּה | מַרְפְּקָא | עלנבויגן | Ellbogen | gomito | локоть | dirsək |
+| 320 | hospital | N | hôpital | valētūdinārium | νοσοκομεῖον (νοσοκομείο) | בֵּית חוֹלִים | בֵּית מְרִיעַיָּא | שפּיטאָל | Krankenhaus | ospedale | больница | xəstəxana |
 | 321 | hand | N | main | manus | χείρ (χέρι) | יָד | יְדָא | האַנט | Hand | mano | кисть | əl |
 | 322 | palm | N | paume | palma | παλάμη (παλάμη) | כַּף | כַּפָּא | דלאָניע | Handfläche | palmo | ладонь | ovuc |
 | 323 | finger | N | doigt | digitus | δάκτυλος (δάχτυλο) | אֶצְבַּע | אֶצְבְּעָא | פֿינגער | Finger | dito | палец | barmaq |
-| 324 | thumb | N | pouce | pollex | ἀντίχειρ (αντίχειρας) | בֹּהֶן | גּוּדָּלָא | גראָבער פֿינגער | Daumen | pollice | большой палец | baş barmaq |
+| 324 | care (concern) | N | soin | cūra | ἐπιμέλεια (φροντίδα) | דְּאָגָה | יַצִּיפוּתָא | זאָרג | Sorge | cura | забота | qayğı |
 | 325 | nail (finger) | N | ongle | unguis | ὄνυξ (νύχι) | צִפֹּרֶן | טֻפְרָא | נאָגל | Nagel | unghia | ноготь | dırnaq |
 | 326 | chest | N | poitrine | pectus | στῆθος (στήθος) | חָזֶה | חַדְיָא | ברוסטקאַסטן | Brust | petto | грудь | sinə |
 | 327 | breast | N | sein | mamma | μαστός (μαστός) | שַׁד | תַּדָּא | ברוסט | Brust | seno | грудь | döş |
@@ -406,7 +406,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 350 | breath | N | souffle | spīritus | πνοή (ανάσα) | נְשָׁמָה | נִשְׁמְתָא | אָטעם | Atem | respiro | дыхание | nəfəs |
 | 351 | tear (eye) | N | larme | lacrima | δάκρυ (δάκρυ) | דִּמְעָה | דִּמְעֲתָא | טרער | Träne | lacrima | слеза | göz yaşı |
 | 352 | sweat | N | sueur | sūdor | ἱδρώς (ιδρώτας) | זֵעָה | דֵּיעֲתָא | שווייס | Schweiß | sudore | пот | tər |
-| 353 | saliva | N | salive | salīva | σίαλον (σάλιο) | רֹק | רוּקָא | שפּײַעכץ | Speichel | saliva | слюна | tüpürcək |
+| 353 | thirsty | Adj | assoiffé | sitiēns | διψῶν (διψασμένος) | צָמֵא | צְהֵי | דאָרשטיק | durstig | assetato | жаждущий | susuz |
 | 354 | life | N | vie | vīta | βίος (ζωή) | חַיִּים | חַיִּין | לעבן | Leben | vita | жизнь | həyat |
 | 355 | death | N | mort | mors | θάνατος (θάνατος) | מָוֶת | מוֹתָא | טויט | Tod | morte | смерть | ölüm |
 | 356 | health | N | santé | salūs | ὑγίεια (υγεία) | בְּרִיאוּת | אַסְיוּתָא | געזונט | Gesundheit | salute | здоровье | sağlamlıq |
@@ -427,13 +427,13 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 371 | thirst | N | soif | sitis | δίψα (δίψα) | צָמָא | צַהְוָא | דאָרשט | Durst | sete | жажда | susuzluq |
 | 372 | strength | N | force | rōbur | ἰσχύς (δύναμη) | כֹּחַ | חֵילָא | כּוח | Stärke | forza | сила | güc |
 | 373 | weakness | N | faiblesse | īnfirmitās | ἀσθένεια (αδυναμία) | חֻלְשָׁה | חַלָּשׁוּתָא | שוואַכקייט | Schwäche | debolezza | слабость | zəiflik |
-| 374 | fatigue | N | fatigue | lassitūdō | κόπος (κούραση) | עֲיֵפוּת | לְאוּתָא | מידקייט | Müdigkeit | stanchezza | усталость | yorğunluq |
+| 374 | work (deed) | N | travail | labor | ἔργον (έργο) | מַעֲשֶׂה | עֲבָדָא | אַרבעט | Arbeit | lavoro | работа | iş |
 | 375 | age | N | âge | aetās | ἡλικία (ηλικία) | גִּיל | שְׁנַיָּא | עלטער | Alter | età | возраст | yaş |
 | 376 | breathe | V | respirer | spīrō | πνέω (αναπνέω) | נָשַׁם | נְשַׁם | אָטעמען | atmen | respirare | дышать | nəfəs almaq |
 | 377 | eat | V | manger | edō | ἐσθίω (τρώω) | אָכַל | אֲכַל | עסן | essen | mangiare | есть | yemək |
 | 378 | drink | V | boire | bibō | πίνω (πίνω) | שָׁתָה | שְׁתָה | טרינקען | trinken | bere | пить | içmək |
-| 379 | swallow | V | avaler | dēvorō | καταπίνω (καταπίνω) | בָּלַע | בְּלַע | שלינגען | schlucken | inghiottire | глотать | udmaq |
-| 380 | chew | V | mâcher | mandō | μασάομαι (μασάω) | לָעַס | לְעַס | קײַען | kauen | masticare | жевать | çeynəmək |
+| 379 | hungry | Adj | affamé | ēsuriēns | πεινῶν (πεινασμένος) | רָעֵב | כְּפֵן | הונגעריק | hungrig | affamato | голодный | ac |
+| 380 | tired | Adj | fatigué | fessus | κεκμηκώς (κουρασμένος) | עָיֵף | מְשַׁלְהֵי | מיד | müde | stanco | усталый | yorğun |
 | 381 | sleep | V | dormir | dormiō | καθεύδω (κοιμάμαι) | יָשַׁן | דְּמַךְ | שלאָפֿן | schlafen | dormire | спать | yatmaq |
 | 382 | wake | V | s'éveiller | expergīscor | ἐγείρομαι (ξυπνάω) | יָקַץ | אִתְּעַר | אויפֿוואַכן | aufwachen | svegliarsi | просыпаться | oyanmaq |
 | 383 | dream | V | rêver | somniō | ὀνειρώττω (ονειρεύομαι) | חָלַם | חֲלַם | חלומען | träumen | sognare | видеть сон | yuxu görmək |
@@ -487,7 +487,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 426 | bridegroom | N | marié | spōnsus | νυμφίος (γαμπρός) | חָתָן | חַתְנָא | חתן | Bräutigam | sposo | жених | bəy |
 | 427 | grandfather | N | grand-père | avus | πάππος (παππούς) | סָב | סָבָא | זיידע | Großvater | nonno | дед | baba |
 | 428 | grandmother | N | grand-mère | avia | τήθη (γιαγιά) | סָבְתָא | סָבְתָא | באָבע | Großmutter | nonna | бабушка | nənə |
-| 429 | grandson | N | petit-fils | nepōs | υἱωνός (εγγονός) | נֶכֶד | בַּר בְּרָא | אייניקל | Enkel | nipote | внук | nəvə |
+| 429 | society | N | société | societās | κοινωνία (κοινωνία) | חֶבְרָה | חַבְרוּתָא | געזעלשאַפט | Gesellschaft | società | общество | cəmiyyət |
 | 430 | ancestor | N | ancêtre | atavus | πρόγονος (πρόγονος) | אָב קַדְמוֹן | אָב קַדְמָאָה | פֿאָרפֿאָטער | Vorfahr | antenato | предок | əcdad |
 | 431 | descendant | N | descendant | posterus | ἀπόγονος (απόγονος) | צֶאֱצָא | זַרְעָא | אָפּשטאַמיקער | Nachkomme | discendente | потомок | törəmə |
 | 432 | offspring | N | progéniture | prōgeniēs | ἔκγονον (απόγονος) | זֶרַע | זַרְעָא | נאָכקומענשאַפֿט | Nachwuchs | prole | потомство | övlad |
@@ -495,10 +495,10 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 434 | aunt | N | tante | amita | θεία (θεία) | דּוֹדָה | דּוֹדְתָא | מומע | Tante | zia | тётя | bibi |
 | 435 | cousin | N | cousin | cōnsobrīnus | ἀνεψιός (ξάδερφος) | בֶּן־דּוֹד | בַּר דּוֹדָא | קוזין | Cousin | cugino | двоюродный брат | əmioğlu |
 | 436 | nephew | N | neveu | frātris fīlius | ἀδελφιδοῦς (ανιψιός) | בֶּן־אָח | בַּר אַחָא | פּלימעניק | Neffe | nipote | племянник | qardaşoğlu |
-| 437 | father-in-law | N | beau-père | socer | πενθερός (πεθερός) | חָם | חָמָא | שווער | Schwiegervater | suocero | тесть | qayınata |
-| 438 | mother-in-law | N | belle-mère | socrus | πενθερά (πεθερά) | חָמוֹת | חֲמָתָא | שוויגער | Schwiegermutter | suocera | тёща | qayınana |
-| 439 | son-in-law | N | gendre | gener | γαμβρός (γαμπρός) | חָתָן | חַתְנָא | איידעם | Schwiegersohn | genero | зять | kürəkən |
-| 440 | daughter-in-law | N | bru | nurus | νυός (νύφη) | כַּלָּה | כַּלְּתָא | שנור | Schwiegertochter | nuora | невестка | gəlin |
+| 437 | group | N | groupe | grex | ὅμιλος (ομάδα) | קְבוּצָה | סִיעֲתָא | גרופּע | Gruppe | gruppo | группа | qrup |
+| 438 | lord | N | seigneur | dominus | κύριος (κύριος) | אָדוֹן | מָרֵא | האַר | Herr | signore | господин | ağa |
+| 439 | profession | N | profession | ars | ἐπιτήδευμα (επάγγελμα) | מִקְצוֹעַ | אֻמָּנוּתָא | פּראָפעסיע | Beruf | professione | профессия | peşə |
+| 440 | congregation | N | assemblée | coetus | συναγωγή (συνάθροιση) | עֵדָה | כְּנִשְׁתָּא | קהילה | Gemeinde | congregazione | община | camaat |
 | 441 | widow | N | veuve | vidua | χήρα (χήρα) | אַלְמָנָה | אַרְמַלְתָּא | אַלמנה | Witwe | vedova | вдова | dul qadın |
 | 442 | orphan | N | orphelin | orbus | ὀρφανός (ορφανός) | יָתוֹם | יַתְמָא | יתום | Waise | orfano | сирота | yetim |
 | 443 | heir | N | héritier | hērēs | κληρονόμος (κληρονόμος) | יוֹרֵשׁ | יָרְתָא | יורש | Erbe | erede | наследник | varis |
@@ -520,7 +520,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 459 | guest | N | invité | hospes | ξένος (επισκέπτης) | אוֹרֵחַ | אוּשְׁפִּיזָא | גאַסט | Gast | ospite | гость | qonaq |
 | 460 | host | N | hôte | hospes | ξενοδόκος (οικοδεσπότης) | מְאָרֵחַ | מָרֵי בֵּיתָא | באַלעבאָס | Gastgeber | ospite | хозяин | ev sahibi |
 | 461 | stranger | N | étranger | advena | ξένος (ξένος) | זָר | נוּכְרָאָה | פֿרעמדער | Fremder | straniero | чужак | yad |
-| 462 | sojourner | N | résident étranger | incola | πάροικος (πάροικος) | גֵּר | תּוֹתָבָא | גר | Fremdling | forestiero | пришелец | müvəqqəti sakin |
+| 462 | kind (species) | N | espèce | genus | γένος (είδος) | מִין | זְנָא | מין | Art | specie | вид | növ |
 | 463 | foreigner | N | étranger | peregrīnus | ἀλλότριος (αλλοδαπός) | נָכְרִי | נוּכְרָאָה | אויסלענדער | Ausländer | straniero | иностранец | əcnəbi |
 | 464 | enemy | N | ennemi | hostis | ἐχθρός (εχθρός) | אוֹיֵב | בְּעֵל דְּבָבָא | שׂונא | Feind | nemico | враг | düşmən |
 | 465 | rival | N | rival | aemulus | ἀντίπαλος (αντίπαλος) | צַר | בְּעֵל פְּלוּגְתָּא | קאָנקורענט | Rivale | rivale | соперник | rəqib |
@@ -582,7 +582,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 516 | ray | N | rayon | radius | ἀκτίς (ακτίνα) | קֶרֶן | קַרְנָא | שטראַל | Strahl | raggio | луч | şüa |
 | 517 | fire | N | feu | ignis | πῦρ (φωτιά) | אֵשׁ | נוּרָא | פֿײַער | Feuer | fuoco | огонь | od |
 | 518 | flame | N | flamme | flamma | φλόξ (φλόγα) | לַהַב | שַׁלְהוֹבִיתָא | פֿלאַם | Flamme | fiamma | пламя | alov |
-| 519 | spark | N | étincelle | scintilla | σπινθήρ (σπίθα) | נִיצוֹץ | נִיצוֹצָא | פֿונק | Funke | scintilla | искра | qığılcım |
+| 519 | garden | N | jardin | hortus | κῆπος (κήπος) | גַּן | גִּנְּתָא | גאָרטן | Garten | giardino | сад | bağ |
 | 520 | smoke | N | fumée | fūmus | καπνός (καπνός) | עָשָׁן | תְּנָנָא | רויך | Rauch | fumo | дым | tüstü |
 | 521 | ash | N | cendre | cinis | τέφρα (στάχτη) | אֵפֶר | קִטְמָא | אַש | Asche | cenere | пепел | kül |
 | 522 | coal | N | charbon | carbō | ἄνθραξ (κάρβουνο) | גַּחֶלֶת | גּוּמְרָא | קויל | Kohle | carbone | уголь | kömür |
@@ -602,7 +602,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 536 | lake | N | lac | lacus | λίμνη (λίμνη) | אֲגַם | יַמְתָא | אָזערע | See | lago | озеро | göl |
 | 537 | marsh | N | marais | palūs | ἕλος (έλος) | בִּצָּה | אֲגַמָּא | זומפּ | Sumpf | palude | болото | bataqlıq |
 | 538 | rain | N | pluie | pluvia | ὑετός (βροχή) | מָטָר | מִטְרָא | רעגן | Regen | pioggia | дождь | yağış |
-| 539 | shower | N | averse | imber | ὄμβρος (μπόρα) | רְבִיבִים | רְסִיסָא | רעגנדל | Schauer | acquazzone | ливень | leysan |
+| 539 | park | N | parc | viridārium | παράδεισος (πάρκο) | פַּרְדֵּס | פַּרְדֵּיסָא | פּאַרק | Park | parco | парк | park |
 | 540 | snow | N | neige | nix | χιών (χιόνι) | שֶׁלֶג | תַּלְגָּא | שניי | Schnee | neve | снег | qar |
 | 541 | ice | N | glace | glaciēs | κρύσταλλος (πάγος) | קֶרַח | גְּלִידָא | אײַז | Eis | ghiaccio | лёд | buz |
 | 542 | frost | N | gel | gelū | πάχνη (παγωνιά) | כְּפוֹר | כְּפוֹרָא | פֿראָסט | Frost | gelo | мороз | şaxta |
@@ -614,7 +614,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 548 | rainbow | N | arc-en-ciel | arcus | ἶρις (ουράνιο τόξο) | קֶשֶׁת | קַשְׁתָּא | רעגנבויגן | Regenbogen | arcobaleno | радуга | göy qurşağı |
 | 549 | air | N | air | āēr | ἀήρ (αέρας) | אֲוִיר | אֲוִירָא | לופֿט | Luft | aria | воздух | hava |
 | 550 | wind | N | vent | ventus | ἄνεμος (άνεμος) | רוּחַ | רוּחָא | ווינט | Wind | vento | ветер | külək |
-| 551 | breeze | N | brise | aura | αὔρα (αύρα) | רוּחַ קַלָּה | רוּחָא קַלִּילָא | ווינטל | Brise | brezza | бриз | meh |
+| 551 | force | N | force | vīs | βία (δύναμη) | כֹּחַ | חֵילָא | כּוח | Kraft | forza | сила | güc |
 | 552 | storm | N | tempête | procella | χειμών (καταιγίδα) | סְעָרָה | עַלְעוּלָא | שטורעם | Sturm | tempesta | буря | fırtına |
 | 553 | tempest | N | tempête | tempestās | θύελλα (θύελλα) | סוּפָה | סוּפָא | בורע | Unwetter | burrasca | шторм | tufan |
 | 554 | thunder | N | tonnerre | tonitrus | βροντή (βροντή) | רַעַם | רַעֲמָא | דונער | Donner | tuono | гром | göy gurultusu |
@@ -636,7 +636,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 570 | cliff | N | falaise | rūpēs | κρημνός (γκρεμός) | צוּק | שְׁקִיפָא | פֿעלדזוואַנט | Klippe | scogliera | утёс | uçurum |
 | 571 | rock | N | rocher | saxum | πέτρα (βράχος) | סֶלַע | כֵּיפָא | פֿעלדז | Fels | roccia | скала | qaya |
 | 572 | stone | N | pierre | lapis | λίθος (πέτρα) | אֶבֶן | אַבְנָא | שטיין | Stein | pietra | камень | daş |
-| 573 | pebble | N | caillou | calculus | ψῆφος (βότσαλο) | חָצָץ | צְרָרָא | שטיינדל | Kiesel | ciottolo | галька | çınqıl |
+| 573 | weather | N | temps | tempestās | ὥρα (καιρός) | מֶזֶג אֲוִיר | אֲוֵירָא | וועטער | Wetter | tempo | погода | hava |
 | 574 | sand | N | sable | harēna | ἄμμος (άμμος) | חוֹל | חָלָא | זאַמד | Sand | sabbia | песок | qum |
 | 575 | dust | N | poussière | pulvis | κόνις (σκόνη) | עָפָר | עַפְרָא | שטויב | Staub | polvere | пыль | toz |
 | 576 | clay | N | argile | argilla | πηλός (πηλός) | חֹמֶר | טִינָא | ליים | Ton | argilla | глина | gil |
@@ -648,7 +648,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 582 | shore | N | rivage | lītus | αἰγιαλός (ακτή) | חוֹף | כֵּיף יַמָּא | ברעג | Ufer | riva | берег | sahil |
 | 583 | coast | N | côte | ōra | ἀκτή (ακτή) | חוֹף | סְפַר יַמָּא | באָרטן | Küste | costa | побережье | qıyı |
 | 584 | harbor | N | port | portus | λιμήν (λιμάνι) | מָחוֹז | לִמֵּינָא | פּאָרט | Hafen | porto | гавань | liman |
-| 585 | straits | N | détroit | fretum | πορθμός (στενό) | מֵצַר | מֵיצְרָא | ים־ענגעניש | Meerenge | stretto | пролив | boğaz |
+| 585 | country | N | pays | patria | χώρα (χώρα) | אֶרֶץ | אַתְרָא | לאַנד | Land | paese | страна | ölkə |
 | 586 | shine | V | briller | lūceō | λάμπω (λάμπω) | זָרַח | נְהַר | שײַנען | scheinen | splendere | сиять | parlamaq |
 | 587 | glow | V | luire | candeō | στίλβω (φέγγω) | לָהַט | צְהַר | גליען | glühen | ardere | светиться | közərmək |
 | 588 | rain | V | pleuvoir | pluit | ὕω (βρέχει) | מָטַר | מְטַר | רעגענען | regnen | piovere | дождить | yağmaq |
@@ -700,7 +700,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 629 | fox | N | renard | vulpēs | ἀλώπηξ (αλεπού) | שׁוּעָל | תַּעֲלָא | פֿוקס | Fuchs | volpe | лиса | tülkü |
 | 630 | deer | N | cerf | cervus | ἔλαφος (ελάφι) | אַיָּל | אַיָּלָא | הירש | Hirsch | cervo | олень | maral |
 | 631 | gazelle | N | gazelle | dorcas | δορκάς (γαζέλα) | צְבִי | טַבְיָא | גאַזעל | Gazelle | gazzella | газель | ceyran |
-| 632 | hare | N | lièvre | lepus | λαγώς (λαγός) | אַרְנֶבֶת | אַרְנְבָא | האָז | Hase | lepre | заяц | dovşan |
+| 632 | fine flour | N | fleur de farine | simila | σεμίδαλις (σιμιγδάλι) | סֹלֶת | סֻלְתָּא | פיין מעל | Feinmehl | fior di farina | мука высшего сорта | narın un |
 | 633 | mouse | N | souris | mūs | μῦς (ποντίκι) | עַכְבָּר | עַכְבְּרָא | מויז | Maus | topo | мышь | siçan |
 | 634 | bird | N | oiseau | avis | ὄρνις (πουλί) | צִפּוֹר | צִפְּרָא | פֿויגל | Vogel | uccello | птица | quş |
 | 635 | eagle | N | aigle | aquila | ἀετός (αετός) | נֶשֶׁר | נִשְׁרָא | אָדלער | Adler | aquila | орёл | qartal |
@@ -709,7 +709,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 638 | pigeon | N | pigeon | columbus | περιστερά (περιστέρι) | יוֹנָה | יוֹנָא | טויב | Taube | piccione | голубь | göyərçin |
 | 639 | raven | N | corbeau | corvus | κόραξ (κοράκι) | עוֹרֵב | עוֹרְבָא | ראָב | Rabe | corvo | ворон | quzğun |
 | 640 | owl | N | hibou | būbō | γλαῦξ (κουκουβάγια) | יַנְשׁוּף | קַפּוּפָא | סאָווע | Eule | gufo | сова | bayquş |
-| 641 | sparrow | N | moineau | passer | στρουθίον (σπουργίτι) | דְּרוֹר | צִפְּרָא | שפּערלינג | Spatz | passero | воробей | sərçə |
+| 641 | sugar | N | sucre | saccharum | σάκχαρον (ζάχαρη) | סֻכָּר | שַׁכַּרָא | צוקער | Zucker | zucchero | сахар | şəkər |
 | 642 | rooster | N | coq | gallus | ἀλεκτρυών (κόκορας) | תַּרְנְגוֹל | תַּרְנְגוֹלָא | האָן | Hahn | gallo | петух | xoruz |
 | 643 | fish | N | poisson | piscis | ἰχθύς (ψάρι) | דָּג | נוּנָא | פֿיש | Fisch | pesce | рыба | balıq |
 | 644 | whale | N | baleine | bālaena | κῆτος (φάλαινα) | תַּנִּין | תַּנִּינָא | וואַלפֿיש | Wal | balena | кит | balina |
@@ -736,7 +736,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 665 | root | N | racine | rādīx | ῥίζα (ρίζα) | שֹׁרֶשׁ | שָׁרְשָׁא | וואָרצל | Wurzel | radice | корень | kök |
 | 666 | trunk | N | tronc | truncus | στέλεχος (κορμός) | גֶּזַע | גֻּזְעָא | שטאַם | Stamm | tronco | ствол | gövdə |
 | 667 | branch | N | branche | rāmus | κλάδος (κλαδί) | עָנָף | עַנְפָא | צווײַג | Ast | ramo | ветвь | budaq |
-| 668 | bough | N | rameau | rāmus | κλών (κλαδί) | שׂוֹךְ | סוֹכָא | צווײַג | Zweig | ramo | сук | iri budaq |
+| 668 | apple | N | pomme | mālum | μῆλον (μήλο) | תַּפּוּחַ | תַּפּוּחָא | עפּל | Apfel | mela | яблоко | alma |
 | 669 | leaf | N | feuille | folium | φύλλον (φύλλο) | עָלֶה | טַרְפָא | בלאַט | Blatt | foglia | лист | yarpaq |
 | 670 | flower | N | fleur | flōs | ἄνθος (λουλούδι) | פֶּרַח | נִצָּא | בלום | Blume | fiore | цветок | çiçək |
 | 671 | fruit | N | fruit | frūctus | καρπός (φρούτο) | פְּרִי | אִבָּא | פֿרוכט | Frucht | frutto | плод | meyvə |
@@ -744,9 +744,9 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 673 | grain | N | grain | grānum | σῖτος (σιτηρά) | דָּגָן | עֲבוּרָא | תּבואה | Getreide | grano | зерно | taxıl |
 | 674 | wheat | N | blé | trīticum | πυρός (σιτάρι) | חִטָּה | חִנְטְתָא | ווייץ | Weizen | frumento | пшеница | buğda |
 | 675 | barley | N | orge | hordeum | κριθή (κριθάρι) | שְׂעֹרָה | סְעָרְתָא | גערשט | Gerste | orzo | ячмень | arpa |
-| 676 | ear (grain) | N | épi | spīca | στάχυς (στάχυ) | שִׁבֹּלֶת | שֻׁבַּלְתָּא | זאַנג | Ähre | spiga | колос | sünbül |
+| 676 | he-goat | N | bouc | hircus | τράγος (τράγος) | שָׂעִיר | צְפִירָא | באָק | Ziegenbock | caprone | козёл | təkə |
 | 677 | straw | N | paille | strāmen | ἄχυρον (άχυρο) | תֶּבֶן | תִּבְנָא | שטרוי | Stroh | paglia | солома | saman |
-| 678 | chaff | N | balle | palea | ἄχυρον (άχυρο) | מֹץ | עוּרָא | שפּריי | Spreu | pula | мякина | kəpək |
+| 678 | livestock | N | bétail | pecus | κτήνη (ζωντανά) | מִקְנֶה | בְּעִירָא | פי | Vieh | bestiame | скот | mal-qara |
 | 679 | vine | N | vigne | vītis | ἄμπελος (αμπέλι) | גֶּפֶן | גּוּפְנָא | ווײַנשטאָק | Weinstock | vite | виноградная лоза | tənək |
 | 680 | grape | N | raisin | ūva | σταφυλή (σταφύλι) | עֵנָב | עִנְבָא | ווײַנטרויב | Traube | uva | виноград | üzüm |
 | 681 | olive | N | olive | olīva | ἐλάα (ελιά) | זַיִת | זֵיתָא | איילבירט | Olive | oliva | оливка | zeytun |
@@ -803,7 +803,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 727 | moment | N | moment | mōmentum | ῥοπή (στιγμή) | רֶגַע | רִגְעָא | מאָמענט | Moment | momento | момент | an |
 | 728 | instant | N | instant | punctum temporis | στιγμή (στιγμή) | כְּהֶרֶף עַיִן | כְּהֶרֶף עֵינָא | רגע | Augenblick | istante | мгновение | ləhzə |
 | 729 | date | N | date | diēs | ἡμερομηνία (ημερομηνία) | תַּאֲרִיךְ | זְמַן יוֹמָא | דאַטע | Datum | data | дата | tarix |
-| 730 | schedule | N | horaire | ōrdō temporum | πρόγραμμα (πρόγραμμα) | לוּחַ זְמַנִּים | סִדְרָא דְּזִמְנַיָּא | פּלאַן | Zeitplan | orario | расписание | cədvəl |
+| 730 | opportunity | N | occasion | occāsiō | καιρός (ευκαιρία) | הִזְדַּמְּנוּת | עִדָּנָא | געלעגנהייט | Gelegenheit | opportunità | возможность | fürsət |
 | 731 | beginning | N | début | initium | ἀρχή (αρχή) | רֵאשִׁית | שֵׁרוּיָא | אָנהייב | Anfang | inizio | начало | başlanğıc |
 | 732 | middle | N | milieu | medium | μέσον (μέση) | תָּוֶךְ | מְצִיעוּתָא | מיטן | Mitte | mezzo | середина | orta |
 | 733 | end | N | fin | fīnis | τέλος (τέλος) | קֵץ | סוֹפָא | סוף | Ende | fine | конец | son |
@@ -813,7 +813,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 737 | sabbath | N | sabbat | sabbatum | σάββατον (Σάββατο) | שַׁבָּת | שַׁבְּתָא | שבת | Sabbat | sabato | суббота | şənbə |
 | 738 | festival | N | fête | fēstum | ἑορτή (γιορτή) | חַג | חַגָּא | יום־טובֿ | Fest | festa | праздник | bayram |
 | 739 | jubilee | N | jubilé | iūbilaeus | ἰωβηλαῖος (ιωβηλαίο) | יוֹבֵל | יוֹבֵלָא | יובֿל | Jubiläum | giubileo | юбилей | yubiley |
-| 740 | anniversary | N | anniversaire | anniversārium | ἐπέτειος (επέτειος) | יוֹם שָׁנָה | תְּקוּפַת שַׁתָּא | יאָרטאָג | Jahrestag | anniversario | годовщина | ildönümü |
+| 740 | vacation | N | vacances | fēriae | σχολή (διακοπές) | חֻפְשָׁה | נְיָחָא | וואַקאַציע | Urlaub | vacanza | отпуск | məzuniyyət |
 | 741 | number | N | nombre | numerus | ἀριθμός (αριθμός) | מִסְפָּר | מִנְיָנָא | נומער | Zahl | numero | число | say |
 | 742 | amount | N | quantité | summa | ποσόν (ποσό) | כַּמּוּת | סְכוּמָא | סכום | Menge | quantità | количество | miqdar |
 | 743 | sum | N | somme | summa | ἄθροισμα (άθροισμα) | סְכוּם | כְּלָלָא | סומע | Summe | somma | сумма | cəm |
@@ -830,9 +830,9 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 754 | cubit | N | coudée | cubitum | πῆχυς (πήχης) | אַמָּה | אַמְּתָא | אייל | Elle | cubito | локоть | dirsək |
 | 755 | shekel | N | sicle | sīclus | σίκλος (σέκελ) | שֶׁקֶל | סִלְעָא | שקל | Schekel | siclo | шекель | şekel |
 | 756 | talent (weight) | N | talent | talentum | τάλαντον (τάλαντο) | כִּכָּר | כַּכְּרָא | טאַלאַנט | Talent | talento | талант | talant |
-| 757 | ephah | N | épha | ephī | οἰφί (εφά) | אֵיפָה | אֵיפְתָא | איפֿה | Efa | efa | ефа | efa |
+| 757 | few | Adj | peu | paucī | ὀλίγος (λίγος) | מְעַט | זְעֵיר | ווייניק | wenige | pochi | малочисленный | az |
 | 758 | mile | N | mille | mīliārium | μίλιον (μίλι) | מִיל | מִילָא | מײַל | Meile | miglio | миля | mil |
-| 759 | stade | N | stade | stadium | στάδιον (στάδιο) | רִיס | אִסְטַדְיָא | סטאַדיע | Stadion | stadio | стадий | stadi |
+| 759 | all (every) | Adj | tout | omnis | πᾶς (όλος) | כֹּל | כֹּל | אַלע | alle | tutto | весь | bütün |
 | 760 | weight | N | poids | pondus | βάρος (βάρος) | מִשְׁקָל | מַתְקְלָא | וואָג | Gewicht | peso | вес | çəki |
 | 761 | one | Adj | un | ūnus | εἷς (ένας) | אֶחָד | חַד | איינס | eins | uno | один | bir |
 | 762 | two | Adj | deux | duo | δύο (δύο) | שְׁנַיִם | תְּרֵין | צוויי | zwei | due | два | iki |
@@ -887,15 +887,15 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 806 | chamber | N | chambre | cubiculum | θάλαμος (θάλαμος) | לִשְׁכָּה | תַּוָּנָא | קאַמער | Kammer | camera | палата | hücrə |
 | 807 | door | N | porte | iānua | θύρα (πόρτα) | דֶּלֶת | תַּרְעָא | טיר | Tür | porta | дверь | qapı |
 | 808 | gate | N | portail | porta | πύλη (πύλη) | שַׁעַר | תְּרַע | טויער | Tor | cancello | ворота | darvaza |
-| 809 | threshold | N | seuil | līmen | οὐδός (κατώφλι) | סַף | אַסְקוּפְתָּא | שוועל | Schwelle | soglia | порог | astana |
+| 809 | kitchen | N | cuisine | culīna | μαγειρεῖον (κουζίνα) | מִטְבָּח | בֵּית בִּשּׁוּלָא | קיך | Küche | cucina | кухня | mətbəx |
 | 810 | window | N | fenêtre | fenestra | θυρίς (παράθυρο) | חַלּוֹן | כַּוְּתָא | פֿענצטער | Fenster | finestra | окно | pəncərə |
 | 811 | wall | N | mur | mūrus | τεῖχος (τοίχος) | קִיר | כּוֹתְלָא | וואַנט | Wand | muro | стена | divar |
 | 812 | roof | N | toit | tēctum | στέγη (στέγη) | גָּג | אִיגָּרָא | דאַך | Dach | tetto | крыша | dam |
 | 813 | floor | N | sol | pavimentum | ἔδαφος (δάπεδο) | רִצְפָּה | אַרְעִיתָא | פּאָדלאָגע | Boden | pavimento | пол | döşəmə |
 | 814 | pillar | N | pilier | columna | στῦλος (κολόνα) | עַמּוּד | עַמּוּדָא | זײַל | Säule | pilastro | колонна | sütun |
-| 815 | beam | N | poutre | trabs | δοκός (δοκάρι) | קוֹרָה | שְׁרִיתָא | באַלקן | Balken | trave | балка | tir |
+| 815 | desk | N | bureau | mēnsa scrīptōria | γραφεῖον (γραφείο) | מִכְתָּבָה | פָּתוֹרָא | שרייבטיש | Schreibtisch | scrivania | письменный стол | yazı masası |
 | 816 | courtyard | N | cour | ārea | αὐλή (αυλή) | חָצֵר | דַּרְתָּא | הויף | Hof | cortile | двор | həyət |
-| 817 | hearth | N | âtre | focus | ἑστία (εστία) | אָח | תַּנּוּרָא | אויוון | Herd | focolare | очаг | ocaq |
+| 817 | shop (store) | N | magasin | taberna | ἐργαστήριον (κατάστημα) | חֲנוּת | חָנוּתָא | געשעפט | Geschäft | negozio | магазин | mağaza |
 | 818 | oven | N | four | furnus | κλίβανος (φούρνος) | תַּנּוּר | אַתּוּנָא | באַקאויוון | Ofen | forno | печь | soba |
 | 819 | tower | N | tour | turris | πύργος (πύργος) | מִגְדָּל | מִגְדְּלָא | טורעם | Turm | torre | башня | qüllə |
 | 820 | city | N | ville | urbs | πόλις (πόλη) | עִיר | קַרְתָּא | שטאָט | Stadt | città | город | şəhər |
@@ -911,47 +911,47 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 830 | throne | N | trône | solium | θρόνος (θρόνος) | כִּסֵּא מַלְכוּת | כָּרְסֵא | טראָן | Thron | trono | трон | taxt |
 | 831 | bed | N | lit | lectus | κλίνη (κρεβάτι) | מִטָּה | עַרְסָא | בעט | Bett | letto | кровать | çarpayı |
 | 832 | lamp | N | lampe | lucerna | λύχνος (λάμπα) | נֵר | שְׁרָגָא | לאָמפּ | Lampe | lampada | лампа | çıraq |
-| 833 | candle | N | bougie | candēla | κηρίον (κερί) | נֵר שַׁעֲוָה | בּוּצִינָא | ליכט | Kerze | candela | свеча | şam |
+| 833 | dinner | N | dîner | cēna | δεῖπνον (δείπνο) | אֲרוּחַת עֶרֶב | סְעוּדַת רַמְשָׁא | וועטשערע | Abendessen | cena | ужин | şam yeməyi |
 | 834 | mirror | N | miroir | speculum | κάτοπτρον (καθρέφτης) | מַרְאָה | מַחֲזִיתָא | שפּיגל | Spiegel | specchio | зеркало | güzgü |
 | 835 | key | N | clé | clāvis | κλείς (κλειδί) | מַפְתֵּחַ | מַפְתְּחָא | שליסל | Schlüssel | chiave | ключ | açar |
 | 836 | vessel | N | récipient | vās | ἀγγεῖον (δοχείο) | כְּלִי | מָאנָא | כּלי | Gefäß | recipiente | сосуд | qab |
 | 837 | cup | N | coupe | pōculum | ποτήριον (ποτήρι) | כּוֹס | כָּסָא | בעכער | Becher | coppa | чаша | fincan |
 | 838 | bowl | N | bol | patera | φιάλη (μπολ) | קְעָרָה | פִּינְכָא | שיסל | Schüssel | ciotola | миска | kasa |
-| 839 | pot | N | marmite | olla | χύτρα (κατσαρόλα) | סִיר | קִדְרָא | טאָפּ | Topf | pentola | горшок | qazan |
-| 840 | jar | N | jarre | amphora | κέραμος (βάζο) | כַּד | כַּדָּא | קרוג | Krug | giara | кувшин | küpə |
-| 841 | basket | N | panier | corbis | κάλαθος (καλάθι) | סַל | סַלָּא | קאָרב | Korb | cesto | корзина | səbət |
-| 842 | sack | N | sac | saccus | σάκκος (σάκος) | שַׂק | שַׂקָּא | זאַק | Sack | sacco | мешок | kisə |
+| 839 | glass (cup) | N | verre | pōculum | ποτήριον (ποτήρι) | כּוֹס | כָּסָא | גלאָז | Glas | bicchiere | стакан | stəkan |
+| 840 | plate (dish) | N | assiette | patina | πινάκιον (πιάτο) | צַלַּחַת | פִּנְכָא | טעלער | Teller | piatto | тарелка | boşqab |
+| 841 | fork | N | fourchette | furca | περόνη (πιρούνι) | מַזְלֵג | צִנּוֹרָא | גאָפּל | Gabel | forchetta | вилка | çəngəl |
+| 842 | spoon | N | cuillère | cochleāre | κοχλιάριον (κουτάλι) | כַּף | תַּרְוָדָא | לעפל | Löffel | cucchiaio | ложка | qaşıq |
 | 843 | food | N | nourriture | cibus | τροφή (τροφή) | אֹכֶל | מֵיכְלָא | עסן | Nahrung | cibo | еда | yemək |
 | 844 | bread | N | pain | pānis | ἄρτος (ψωμί) | לֶחֶם | לַחְמָא | ברויט | Brot | pane | хлеб | çörək |
 | 845 | flour | N | farine | farīna | ἄλευρον (αλεύρι) | קֶמַח | קִמְחָא | מעל | Mehl | farina | мука | un |
 | 846 | dough | N | pâte | massa | φύραμα (ζύμη) | בָּצֵק | לִישָׁא | טייג | Teig | impasto | тесто | xəmir |
-| 847 | leaven | N | levain | fermentum | ζύμη (προζύμι) | שְׂאֹר | חֲמִירָא | זויערטייג | Sauerteig | lievito | закваска | maya |
+| 847 | coffee | N | café | coffea | καφές (καφές) | קָפֶה | קָפֶה | קאַווע | Kaffee | caffè | кофе | qəhvə |
 | 848 | oil | N | huile | oleum | ἔλαιον (λάδι) | שֶׁמֶן | מִשְׁחָא | אייל | Öl | olio | масло | yağ |
 | 849 | wine | N | vin | vīnum | οἶνος (κρασί) | יַיִן | חַמְרָא | ווײַן | Wein | vino | вино | şərab |
-| 850 | vinegar | N | vinaigre | acētum | ὄξος (ξίδι) | חֹמֶץ | חַלָּא | עסיק | Essig | aceto | уксус | sirkə |
+| 850 | tea | N | thé | thēa | τέιον (τσάι) | תֵּה | תֵּה | טיי | Tee | tè | чай | çay |
 | 851 | milk | N | lait | lac | γάλα (γάλα) | חָלָב | חַלְבָא | מילך | Milch | latte | молоко | süd |
-| 852 | butter | N | beurre | būtȳrum | βούτυρον (βούτυρο) | חֶמְאָה | חֶמְאָתָא | פּוטער | Butter | burro | сливочное масло | kərə yağı |
-| 853 | cheese | N | fromage | cāseus | τυρός (τυρί) | גְּבִינָה | גּוּבְנָא | קעז | Käse | formaggio | сыр | pendir |
+| 852 | breakfast | N | petit-déjeuner | ientāculum | ἀκράτισμα (πρωινό) | אֲרוּחַת בֹּקֶר | פַּת שַׁחֲרִית | פרישטיק | Frühstück | colazione | завтрак | səhər yeməyi |
+| 853 | lunch | N | déjeuner | prandium | ἄριστον (μεσημεριανό) | אֲרוּחַת צָהֳרַיִם | סְעוּדַת טִיהֲרָא | מיטאָג | Mittagessen | pranzo | обед | nahar |
 | 854 | honey | N | miel | mel | μέλι (μέλι) | דְּבַשׁ | דּוּבְשָׁא | האָניק | Honig | miele | мёд | bal |
 | 855 | salt | N | sel | sāl | ἅλς (αλάτι) | מֶלַח | מִלְחָא | זאַלץ | Salz | sale | соль | duz |
 | 856 | spice | N | épice | arōma | ἄρωμα (μπαχαρικό) | בֹּשֶׂם | בּוּסְמָא | געווירץ | Gewürz | spezia | пряность | ədviyyat |
 | 857 | meat | N | viande | carō | κρέας (κρέας) | בָּשָׂר | בִּשְׂרָא | פֿלייש | Fleisch | carne | мясо | ət |
 | 858 | fat | N | graisse | adeps | στέαρ (λίπος) | חֵלֶב | תַּרְבָּא | פֿעטס | Fett | grasso | жир | piy |
-| 859 | broth | N | bouillon | iūs | ζωμός (ζωμός) | מָרָק | מְרַקָא | יויך | Brühe | brodo | бульон | bulyon |
+| 859 | soup | N | soupe | iūs | ζωμός (σούπα) | מָרָק | רוֹטְבָא | זופּ | Suppe | zuppa | суп | şorba |
 | 860 | meal | N | repas | cēna | δεῖπνον (γεύμα) | אֲרוּחָה | סְעוּדְתָא | מאָלצײַט | Mahlzeit | pasto | трапеза | yemək |
 | 861 | feast | N | festin | epulae | ἑορτή (γιορτή) | מִשְׁתֶּה | מִשְׁתְּיָא | סעודה | Festmahl | banchetto | пир | ziyafət |
 | 862 | garment | N | vêtement | vestis | ἱμάτιον (ένδυμα) | בֶּגֶד | לְבוּשָׁא | בגד | Gewand | veste | одежда | geyim |
 | 863 | cloak | N | manteau | pallium | χλαῖνα (μανδύας) | מְעִיל | גְּלִימָא | מאַנטל | Mantel | mantello | плащ | plaş |
-| 864 | tunic | N | tunique | tunica | χιτών (χιτώνας) | כֻּתֹּנֶת | כִּיתּוּנָא | טוניקע | Tunika | tunica | туника | tunika |
+| 864 | trousers | N | pantalon | brācae | ἀναξυρίδες (παντελόνι) | מִכְנָסַיִם | סַרְבָּלִין | הויזן | Hose | pantaloni | брюки | şalvar |
 | 865 | robe | N | robe | stola | στολή (ρόμπα) | אַדֶּרֶת | אִצְטְלָא | קאַפֿטאַן | Robe | toga | одеяние | xələt |
 | 866 | belt | N | ceinture | cingulum | ζώνη (ζώνη) | חֲגוֹרָה | הֶמְיָנָא | גאַרטל | Gürtel | cintura | пояс | kəmər |
-| 867 | sandal | N | sandale | solea | σάνδαλον (σανδάλι) | סַנְדָּל | סַנְדְּלָא | סאַנדאַל | Sandale | sandalo | сандалия | səndəl |
+| 867 | dress | N | robe | stola | πέπλος (φόρεμα) | שִׂמְלָה | לְבוּשָׁא | קלייד | Kleid | vestito | платье | paltar |
 | 868 | shoe | N | chaussure | calceus | ὑπόδημα (παπούτσι) | נַעַל | מְסָנָא | שוך | Schuh | scarpa | башмак | ayaqqabı |
 | 869 | hat | N | chapeau | pilleus | πέτασος (καπέλο) | כּוֹבַע | כּוֹבְעָא | הוט | Hut | cappello | шляпа | papaq |
-| 870 | veil | N | voile | vēlum | κάλυμμα (πέπλο) | צָעִיף | עֵיפָא | שלייער | Schleier | velo | вуаль | örtük |
+| 870 | shirt | N | chemise | camīsia | χιτωνίσκος (πουκάμισο) | חֻלְצָה | כִּתּוּנָא | העמד | Hemd | camicia | рубашка | köynək |
 | 871 | crown | N | couronne | corōna | στέφανος (στέμμα) | כֶּתֶר | תָּגָא | קרוין | Krone | corona | корона | tac |
 | 872 | ring | N | bague | ānulus | δακτύλιος (δαχτυλίδι) | טַבַּעַת | עִזְקְתָא | רינג | Ring | anello | кольцо | üzük |
-| 873 | necklace | N | collier | monīle | ὅρμος (κολιέ) | רָבִיד | הַמְנִיכָא | האַלדזבאַנד | Halskette | collana | ожерелье | boyunbağı |
+| 873 | coat | N | manteau | pallium | ἱμάτιον (παλτό) | מְעִיל | גְּלִימָא | מאַנטל | Mantel | cappotto | пальто | palto |
 | 874 | wool | N | laine | lāna | ἔριον (μαλλί) | צֶמֶר | עַמְרָא | וואָל | Wolle | lana | шерсть | yun |
 | 875 | linen | N | lin | līnum | λίνον (λινό) | פִּשְׁתָּן | כִּתָּנָא | לײַוונט | Leinen | lino | лён | kətan |
 | 876 | silk | N | soie | sēricum | σηρικόν (μετάξι) | מֶשִׁי | שִׁירָאִין | זײַד | Seide | seta | шёлк | ipək |
@@ -960,7 +960,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 879 | silver | N | argent | argentum | ἄργυρος (ασήμι) | כֶּסֶף | כַּסְפָּא | זילבער | Silber | argento | серебро | gümüş |
 | 880 | bronze | N | bronze | aes | χαλκός (χαλκός) | נְחֹשֶׁת | נְחָשָׁא | בראָנדז | Bronze | bronzo | бронза | tunc |
 | 881 | iron | N | fer | ferrum | σίδηρος (σίδερο) | בַּרְזֶל | פַּרְזְלָא | אײַזן | Eisen | ferro | железо | dəmir |
-| 882 | lead | N | plomb | plumbum | μόλυβδος (μόλυβδος) | עוֹפֶרֶת | אֲבָרָא | בלײַ | Blei | piombo | свинец | qurğuşun |
+| 882 | paper | N | papier | charta | πάπυρος (χαρτί) | נְיָר | נְיָרָא | פּאַפּיר | Papier | carta | бумага | kağız |
 | 883 | wood | N | bois | lignum | ξύλον (ξύλο) | עֵץ | אָעָא | האָלץ | Holz | legno | древесина | odun |
 | 884 | timber | N | bois de charpente | māteria | ὕλη (ξυλεία) | עֵצִים | קִיסָא | בוי־האָלץ | Bauholz | legname | брус | taxta-şalban |
 | 885 | rope | N | corde | fūnis | σχοινίον (σχοινί) | חֶבֶל | חַבְלָא | שטריק | Seil | corda | верёвка | kəndir |
@@ -969,8 +969,8 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 888 | ship | N | navire | nāvis | ναῦς (πλοίο) | אֳנִיָּה | אִילְפָא | שיף | Schiff | nave | корабль | gəmi |
 | 889 | boat | N | bateau | scapha | πλοῖον (βάρκα) | סִירָה | סְפִינְתָא | שיפֿל | Boot | barca | лодка | qayıq |
 | 890 | sail | N | voile | vēlum | ἱστίον (πανί) | מִפְרָשׂ | קִלְעָא | זעגל | Segel | vela | парус | yelkən |
-| 891 | oar | N | rame | rēmus | κώπη (κουπί) | מָשׁוֹט | מְשׁוֹטָא | רודער | Ruder | remo | весло | avar |
-| 892 | anchor | N | ancre | ancora | ἄγκυρα (άγκυρα) | עֹגֶן | עוֹגִינָא | אַנקער | Anker | ancora | якорь | lövbər |
+| 891 | train | N | train | trāmen | ἁμαξοστοιχία (τρένο) | רַכֶּבֶת | רַכֶּבְתָּא | באַן | Zug | treno | поезд | qatar |
+| 892 | car (carriage) | N | voiture | carrus | ὄχημα (αυτοκίνητο) | מְכוֹנִית | עֲגַלְתָּא | אויטאָ | Auto | macchina | машина | avtomobil |
 | 893 | knife | N | couteau | culter | μάχαιρα (μαχαίρι) | סַכִּין | סַכִּינָא | מעסער | Messer | coltello | нож | bıçaq |
 | 894 | axe | N | hache | secūris | πέλεκυς (τσεκούρι) | גַּרְזֶן | חַצִּינָא | האַק | Axt | ascia | топор | balta |
 | 895 | hammer | N | marteau | malleus | σφῦρα (σφυρί) | פַּטִּישׁ | אַרְזַפְתָּא | האַמער | Hammer | martello | молоток | çəkic |
@@ -1001,9 +1001,9 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 915 | ark | N | arche | arca | κιβωτός (κιβωτός) | אָרוֹן | אֲרוֹנָא | אָרון | Bundeslade | arca | ковчег | sandıq |
 | 916 | mercy seat | N | propitiatoire | prōpitiātōrium | ἱλαστήριον (ιλαστήριο) | כַּפֹּרֶת | כַּפֹּרְתָא | כּפּורת | Gnadenstuhl | propiziatorio | крышка ковчега | kəffarə qapağı |
 | 917 | cherub | N | chérubin | cherub | χερούβ (χερουβείμ) | כְּרוּב | כְּרוּבָא | כּרובֿ | Cherub | cherubino | херувим | kerub |
-| 918 | menorah | N | ménorah | candēlābrum | λυχνία (επτάφωτη λυχνία) | מְנוֹרָה | מְנַרְתָא | מנורה | Menora | menorah | менора | menora |
-| 919 | ephod | N | éphod | ephod | ἐπωμίς (εφώδ) | אֵפוֹד | אֵפוֹדָא | אפֿוד | Efod | efod | ефод | efod |
-| 920 | censer | N | encensoir | tūribulum | πυρεῖον (θυμιατήρι) | מַחְתָּה | מַחְתְּתָא | מחתּה | Räucherpfanne | incensiere | кадильница | buxurdan |
+| 918 | synagogue | N | synagogue | synagōga | συναγωγή (συναγωγή) | בֵּית כְּנֶסֶת | בֵּי כְנִשְׁתָּא | שול | Synagoge | sinagoga | синагога | sinaqoq |
+| 919 | curtain | N | rideau | vēlum | καταπέτασμα (κουρτίνα) | יְרִיעָה | פַּרְגּוֹדָא | פאָרהאַנג | Vorhang | tenda | занавес | pərdə |
+| 920 | church | N | église | ecclēsia | ἐκκλησία (εκκλησία) | כְּנֵסִיָּה | עֵדְתָּא | קירכע | Kirche | chiesa | церковь | kilsə |
 | 921 | offering (general) | N | offrande | oblātiō | δῶρον (προσφορά) | קׇרְבָּן | קֻרְבָּנָא | קרבן | Opfergabe | offerta | приношение | təqdimə |
 | 922 | sacrifice | N | sacrifice | sacrificium | θυσία (θυσία) | זֶבַח | נִכְסְתָא | זבֿח | Opfer | sacrificio | жертва | qurban |
 | 923 | burnt offering | N | holocauste | holocaustum | ὁλοκαύτωμα (ολοκαύτωμα) | עֹלָה | עֲלָתָא | עולה | Brandopfer | olocausto | всесожжение | yandırma qurbanı |
@@ -1025,7 +1025,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 939 | Passover | N | Pâque | Pascha | Πάσχα (Πάσχα) | פֶּסַח | פִּסְחָא | פּסח | Pessach | Pasqua | Песах | Pasxa |
 | 940 | incense | N | encens | incēnsum | θυμίαμα (θυμίαμα) | קְטֹרֶת | קְטֹרֶת בּוּסְמַיָּא | קטורת | Weihrauch | incenso | фимиам | buxur |
 | 941 | frankincense | N | oliban | tūs | λίβανος (λίβανος) | לְבֹנָה | לְבוֹנְתָא | לבֿונה | Weihrauchharz | olibano | ладан | kündür |
-| 942 | myrrh | N | myrrhe | myrrha | σμύρνα (σμύρνα) | מֹר | מוֹרָא | מירע | Myrrhe | mirra | мирра | mür |
+| 942 | service (worship) | N | culte | cultus | λατρεία (λατρεία) | עֲבֹדָה | פֻּלְחָנָא | עבודה | Gottesdienst | culto | богослужение | ibadət |
 | 943 | anointing oil | N | huile d'onction | oleum ūnctiōnis | ἔλαιον χρίσεως (έλαιο χρίσματος) | שֶׁמֶן הַמִּשְׁחָה | מְשַׁח רְבוּתָא | שמן־המשחה | Salböl | olio dell'unzione | елей помазания | məsh yağı |
 | 944 | tithe | N | dîme | decima | δεκάτη (δεκάτη) | מַעֲשֵׂר | מַעַשְׂרָא | מעשׂר | Zehnter | decima | десятина | ondabir |
 | 945 | firstfruits | N | prémices | prīmitiae | ἀπαρχή (απαρχή) | בִּכּוּרִים | בִּכּוּרַיָּא | בּיכּורים | Erstlingsfrüchte | primizie | начатки | ilk bar |
@@ -1056,7 +1056,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 970 | blemish | N | défaut | macula | μῶμος (ελάττωμα) | מוּם | מוּמָא | מום | Makel | difetto | порок | qüsur |
 | 971 | idol | N | idole | īdōlum | εἴδωλον (είδωλο) | פֶּסֶל | צַלְמָא | אָפּגאָט | Götze | idolo | идол | büt |
 | 972 | oracle | N | oracle | ōrāculum | χρησμός (χρησμός) | דְּבִיר | פִּתְגָם נְבוּאָה | אָראַקל | Orakel | oracolo | оракул | kəhanət |
-| 973 | omen | N | présage | ōmen | οἰωνός (οιωνός) | נַחַשׁ | נַחֲשָׁא | סימן | Vorzeichen | presagio | знамение | əlamət |
+| 973 | profane | V | profaner | profānō | βεβηλόω (βεβηλώνω) | חָלַל | אַחֵל | פאַרשוועכן | entweihen | profanare | осквернять | murdarlamaq |
 | 974 | miracle | N | miracle | mīrāculum | θαῦμα (θαύμα) | מוֹפֵת | נִסָּא | נס | Wunder | miracolo | чудо | möcüzə |
 | 975 | fate | N | destin | fātum | μοῖρα (μοίρα) | גּוֹרָל | חֲלָקָא | גורל | Schicksal | destino | судьба | tale |
 | 976 | underworld | N | enfers | īnferī | ᾍδης (Άδης) | שְׁאוֹל | שְׁאוֹל | אונטערוועלט | Unterwelt | oltretomba | преисподняя | yeraltı dünya |
@@ -1112,7 +1112,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1021 | citizen | N | citoyen | cīvis | πολίτης (πολίτης) | אֶזְרָח | יָתְבָא | בירגער | Bürger | cittadino | гражданин | vətəndaş |
 | 1022 | subject | N | sujet | subditus | ὑπήκοος (υπήκοος) | עֶבֶד | עַבְדָּא | אונטערטאַן | Untertan | suddito | подданный | təbəə |
 | 1023 | noble | N | noble | nōbilis | εὐπατρίδης (ευγενής) | נָדִיב | רַבְרְבָנָא | אַדליקער | Adliger | nobile | дворянин | zadəgan |
-| 1024 | commoner | N | roturier | plēbēius | ἰδιώτης (κοινός πολίτης) | עַם הָאָרֶץ | עַמָּא דְאַרְעָא | פּשוטער מענטש | Bürgerlicher | popolano | простолюдин | sadə xalq |
+| 1024 | station | N | gare | statiō | σταθμός (σταθμός) | תַּחֲנָה | מַשְׁרִיתָא | סטאַנציע | Bahnhof | stazione | станция | stansiya |
 | 1025 | crowd | N | foule | turba | ὄχλος (πλήθος) | הָמוֹן | כְּנִישׁוּתָא | המון | Menge | folla | толпа | izdiham |
 | 1026 | law | N | loi | lēx | νόμος (νόμος) | תּוֹרָה | דָּתָא | געזעץ | Gesetz | legge | закон | qanun |
 | 1027 | constitution | N | constitution | cōnstitūtiō | πολιτεία (σύνταγμα) | חֻקָּה | קְיָמָא | קאָנסטיטוציע | Verfassung | costituzione | конституция | konstitusiya |
@@ -1125,7 +1125,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1034 | judge | N | juge | iūdex | δικαστής (δικαστής) | שׁוֹפֵט | דַּיָּנָא | ריכטער | Richter | giudice | судья | hakim |
 | 1035 | court (legal) | N | tribunal | tribūnal | δικαστήριον (δικαστήριο) | בֵּית דִּין | בֵּי דִינָא | געריכט | Gericht | tribunale | суд | məhkəmə |
 | 1036 | trial | N | procès | iūdicium | κρίσις (δίκη) | מִשְׁפָּט | דִּינָא | פּראָצעס | Prozess | processo | судебный процесс | məhkəmə prosesi |
-| 1037 | lawsuit | N | procès | līs | δίκη (αγωγή) | רִיב | דִּינָא | תּביעה | Klage | causa | иск | iddia |
+| 1037 | spend | V | dépenser | impendō | δαπανάω (ξοδεύω) | הוֹצִיא | אַפֵּק | אויסגעבן | ausgeben | spendere | тратить | xərcləmək |
 | 1038 | witness | N | témoin | testis | μάρτυς (μάρτυρας) | עֵד | סָהֲדָא | עדות | Zeuge | testimone | свидетель | şahid |
 | 1039 | testimony | N | témoignage | testimōnium | μαρτυρία (μαρτυρία) | עֵדוּת | סָהֲדוּתָא | עדות־זאָגן | Zeugnis | testimonianza | свидетельство | ifadə |
 | 1040 | accusation | N | accusation | accūsātiō | κατηγορία (κατηγορία) | שִׂטְנָה | קַטְרוּגָא | באַשולדיקונג | Anklage | accusa | обвинение | ittiham |
@@ -1133,7 +1133,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1042 | verdict | N | verdict | sententia | κρίσις (ετυμηγορία) | פְּסַק דִּין | גְּזַר דִּינָא | אורטייל | Urteil | verdetto | приговор | hökm |
 | 1043 | punishment | N | punition | pūnītiō | τιμωρία (τιμωρία) | עֹנֶשׁ | עוֹנָשָׁא | שטראָף | Strafe | punizione | наказание | cəza |
 | 1044 | penalty | N | peine | poena | ποινή (ποινή) | עֹנֶשׁ | דִּינָא | שטראָף | Buße | pena | кара | cərimə |
-| 1045 | fine | N | amende | multa | ζημία (πρόστιμο) | עֹנֶשׁ כֶּסֶף | קְנָסָא | קנס | Geldstrafe | multa | штраф | cərimə |
+| 1045 | government | N | gouvernement | imperium | πολιτεία (κυβέρνηση) | מֶמְשָׁלָה | שָׁלְטָנָא | רעגירונג | Regierung | governo | правительство | hökumət |
 | 1046 | exile | N | exil | exsilium | φυγή (εξορία) | גָּלוּת | גָּלוּתָא | גלות | Verbannung | esilio | изгнание | sürgün |
 | 1047 | prison | N | prison | carcer | δεσμωτήριον (φυλακή) | בֵּית כֶּלֶא | בֵּית אֲסִירֵי | תּפֿיסה | Gefängnis | prigione | тюрьма | həbsxana |
 | 1048 | chain | N | chaîne | catēna | ἅλυσις (αλυσίδα) | שַׁרְשֶׁרֶת | שִׁלְשְׁלָא | קייט | Kette | catena | цепь | zəncir |
@@ -1141,7 +1141,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1050 | murder | N | meurtre | homicīdium | φόνος (φόνος) | רֶצַח | קְטוֹלָא | מאָרד | Mord | omicidio | убийство | qətl |
 | 1051 | theft | N | vol | fūrtum | κλοπή (κλοπή) | גְּנֵבָה | גְּנֵבְתָּא | גניבֿה | Diebstahl | furto | кража | oğurluq |
 | 1052 | treason | N | trahison | prōditiō | προδοσία (προδοσία) | מֶרֶד | מְרָדָא | פֿאַרראַט | Verrat | tradimento | измена | xəyanət |
-| 1053 | bribe | N | pot-de-vin | mūnus | δῶρον (δωροδοκία) | שֹׁחַד | שׁוֹחְדָא | שוחד | Bestechung | tangente | взятка | rüşvət |
+| 1053 | ticket | N | billet | tessera | σύμβολον (εισιτήριο) | כַּרְטִיס | כַּרְטִיסָא | בילעט | Fahrkarte | biglietto | билет | bilet |
 | 1054 | tax | N | impôt | vectīgal | τέλος (φόρος) | מַס | מִנְדָּה | שטייער | Steuer | tassa | налог | vergi |
 | 1055 | tribute | N | tribut | tribūtum | φόρος (φόρος υποτέλειας) | מִנְחָה | בְּלוֹ | טריבוט | Tribut | tributo | дань | xərac |
 | 1056 | debt | N | dette | dēbitum | χρέος (χρέος) | חוֹב | חוֹבָא | חובֿ | Schuld | debito | долг | borc |
@@ -1176,14 +1176,14 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1085 | accuse | V | accuser | accūsāre | κατηγορεῖν (κατηγορώ) | הֶאֱשִׁים | קַטְרֵג | באַשולדיקן | anklagen | accusare | обвинять | ittiham etmək |
 | 1086 | defend | V | défendre | dēfendere | ἀμύνειν (υπερασπίζω) | גָּנַן | אֲגֵן | פֿאַרטיידיקן | verteidigen | difendere | защищать | müdafiə etmək |
 | 1087 | condemn | V | condamner | damnāre | καταδικάζειν (καταδικάζω) | הִרְשִׁיעַ | חַיֵּב | פֿאַראורטיילן | verurteilen | condannare | осуждать | məhkum etmək |
-| 1088 | acquit | V | acquitter | absolvere | ἀπολύειν (αθωώνω) | הִצְדִּיק | זַכִּי | פֿריישפּרעכן | freisprechen | assolvere | оправдывать | bəraət vermək |
+| 1088 | guilty | Adj | coupable | reus | ἔνοχος (ένοχος) | אָשֵׁם | חַיָּב | שולדיק | schuldig | colpevole | виновный | günahkar |
 | 1089 | punish | V | punir | pūnīre | κολάζειν (τιμωρώ) | עָנַשׁ | עֲנַשׁ | באַשטראָפֿן | bestrafen | punire | наказывать | cəzalandırmaq |
 | 1090 | banish | V | bannir | relēgāre | ἐκβάλλειν (εξορίζω) | גֵּרֵשׁ | תָּרֵךְ | פֿאַרשיקן | verbannen | bandire | изгонять | sürgün etmək |
 | 1091 | buy | V | acheter | emere | ὠνεῖσθαι (αγοράζω) | קָנָה | זְבַן | קויפֿן | kaufen | comprare | покупать | almaq |
 | 1092 | sell | V | vendre | vēndere | πωλεῖν (πουλώ) | מָכַר | זַבֵּן | פֿאַרקויפֿן | verkaufen | vendere | продавать | satmaq |
 | 1093 | pay | V | payer | solvere | τίνειν (πληρώνω) | שִׁלֵּם | שַׁלֵּם | באַצאָלן | bezahlen | pagare | платить | ödəmək |
 | 1094 | owe | V | devoir | dēbēre | ὀφείλειν (οφείλω) | חָב | חָב | שולדיק זיין | schulden | dovere | быть должным | borclu olmaq |
-| 1095 | borrow | V | emprunter | mūtuārī | δανείζεσθαι (δανείζομαι) | לָוָה | יְזֵף | באָרגן | leihen | prendere in prestito | занимать | borc almaq |
+| 1095 | cost | V | coûter | cōnstō | στοιχίζω (κοστίζω) | עָלָה | שְׁוֵי | קאָסטן | kosten | costare | стоить | başa gəlmək |
 | 1096 | lend | V | prêter | mūtuum dare | δανείζειν (δανείζω) | הִלְוָה | אוֹזֵף | אויסלייען | verleihen | prestare | одалживать | borc vermək |
 | 1097 | public | Adj | public | pūblicus | δημόσιος (δημόσιος) | צִבּוּרִי | דְּרַבִּים | עפֿנטלעך | öffentlich | pubblico | общественный | ictimai |
 | 1098 | private | Adj | privé | prīvātus | ἴδιος (ιδιωτικός) | פְּרָטִי | דִּיחִיד | פּריוואַט | privat | privato | частный | şəxsi |
@@ -1240,20 +1240,20 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1144 | sword | N | épée | gladius | ξίφος (σπαθί) | חֶרֶב | סַיְפָא | שװערד | Schwert | spada | меч | qılınc |
 | 1145 | dagger | N | poignard | pūgiō | ἐγχειρίδιον (στιλέτο) | פִּגְיוֹן | סַכִּינָא | דאָלך | Dolch | pugnale | кинжал | xəncər |
 | 1146 | spear | N | lance | hasta | δόρυ (δόρυ) | חֲנִית | רוּמְחָא | שפּיז | Speer | lancia | копьё | nizə |
-| 1147 | javelin | N | javelot | pīlum | ἀκόντιον (ακόντιο) | כִּידוֹן | מַרְנִיתָא | װאָרפֿשפּיז | Wurfspieß | giavellotto | дротик | cida |
+| 1147 | fierce | Adj | féroce | saevus | ἄγριος (άγριος) | עַז | תַּקִּיף | ווילד | wild | feroce | свирепый | vəhşi |
 | 1148 | bow (weapon) | N | arc | arcus | τόξον (τόξο) | קֶשֶׁת | קַשְׁתָּא | בױגן | Bogen | arco | лук | yay |
 | 1149 | arrow | N | flèche | sagitta | βέλος (βέλος) | חֵץ | גִּירָא | פֿײַל | Pfeil | freccia | стрела | ox |
-| 1150 | quiver | N | carquois | pharetra | φαρέτρα (φαρέτρα) | אַשְׁפָּה | אַשְׁפְּתָא | פֿײַלבײַטל | Köcher | faretra | колчан | oxqabı |
+| 1150 | innocent | Adj | innocent | innocēns | ἀθῷος (αθώος) | נָקִי | זַכַּאי | אומשולדיק | unschuldig | innocente | невинный | günahsız |
 | 1151 | sling | N | fronde | funda | σφενδόνη (σφεντόνα) | קֶלַע | קִלְעָא | שלײַדער | Schleuder | fionda | праща | sapand |
 | 1152 | shield | N | bouclier | scūtum | ἀσπίς (ασπίδα) | מָגֵן | תְּרֵיסָא | שילד | Schild | scudo | щит | qalxan |
-| 1153 | buckler | N | targe | parma | πέλτη (μικρή ασπίδα) | צִנָּה | עֲגִילָא | קליינער שילד | Buckler | brocchiero | баклер | kiçik qalxan |
+| 1153 | win | V | gagner | vincō | νικάω (νικώ) | נִצֵּחַ | זְכָא | געווינען | gewinnen | vincere | побеждать | qazanmaq |
 | 1154 | helmet | N | casque | galea | κράνος (κράνος) | כּוֹבַע | קוֹבְעָא | העלם | Helm | elmo | шлем | dəbilqə |
 | 1155 | breastplate | N | cuirasse | lōrīca | θώραξ (θώρακας) | שִׁרְיוֹן | שִׁרְיָנָא | ברוסטפּאַנצער | Brustpanzer | corazza | кираса | sinəlik |
 | 1156 | armor | N | armure | arma | πανοπλία (πανοπλία) | מַדֵּי מִלְחָמָה | לְבוּשׁ זֵינָא | פּאַנצער | Rüstung | armatura | доспехи | zireh |
 | 1157 | chariot | N | char | currus | ἅρμα (άρμα) | מֶרְכָּבָה | רְתִיכָא | שטרייטװאָגן | Streitwagen | carro da guerra | колесница | döyüş arabası |
 | 1158 | banner | N | bannière | vēxillum | σημεῖον (λάβαρο) | נֵס | טִקְסָא | פֿאָן | Banner | stendardo | знамя | bayraq |
 | 1159 | trumpet | N | trompette | tuba | σάλπιγξ (σάλπιγγα) | חֲצֹצְרָה | חֲצֹצַרְתָּא | טרומײט | Trompete | tromba | труба | şeypur |
-| 1160 | ram (battering) | N | bélier | ariēs | κριός (πολιορκητικός κριός) | כַּר | מַחְיָנָא | ראַם | Rammbock | ariete | таран | taran |
+| 1160 | ability | N | capacité | facultās | δύναμις (δύναμη) | יְכֹלֶת | יְכָלְתָּא | פעיקייט | Fähigkeit | capacità | способность | qabiliyyət |
 | 1161 | plunder | N | pillage | praeda | λεία (λεηλασία) | בַּז | בִּזְּתָא | רױב | Plünderung | saccheggio | грабёж | talan |
 | 1162 | booty | N | butin | spolia | λάφυρον (λάφυρο) | שָׁלָל | עֲדָאָה | בויט | Beute | bottino | добыча | qənimət |
 | 1163 | ruin | N | ruine | ruīna | ὄλεθρος (καταστροφή) | חָרְבָּה | חָרְבָּא | חורבן | Verderben | rovina | разорение | xarabalıq |
@@ -1351,18 +1351,18 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1250 | science | N | science | scientia | ἐπιστήμη (επιστήμη) | מַדָּע | מַנְדְּעָא | וויסנשאַפֿט | Wissenschaft | scienza | наука | elm |
 | 1251 | book | N | livre | liber | βιβλίον (βιβλίο) | סֵפֶר | סִפְרָא | בוך | Buch | libro | книга | kitab |
 | 1252 | scroll | N | rouleau | volūmen | κύλινδρος (πάπυρος) | מְגִלָּה | מְגִלְּתָא | מגילה | Schriftrolle | rotolo | свиток | tumar |
-| 1253 | tablet | N | tablette | tabula | πίναξ (πινακίδα) | לוּחַ | לוּחָא | טאָוול | Tafel | tavoletta | табличка | lövhə |
+| 1253 | page | N | page | pāgina | σελίς (σελίδα) | עַמּוּד | דַּפָּא | זייט | Seite | pagina | страница | səhifə |
 | 1254 | pen | N | plume | calamus | κάλαμος (πένα) | עֵט | קוּלְמוֹסָא | פּען | Feder | penna | перо | qələm |
-| 1255 | ink | N | encre | ātrāmentum | μέλαν (μελάνι) | דְּיוֹ | דְּיוֹתָא | טינט | Tinte | inchiostro | чернила | mürəkkəb |
+| 1255 | exam | N | examen | exāmen | ἐξέτασις (εξέταση) | בְּחִינָה | בְּחִינְתָא | עקזאַמען | Prüfung | esame | экзамен | imtahan |
 | 1256 | poem | N | poème | carmen | ποίημα (ποίημα) | שִׁיר | שִׁירְתָא | ליד | Gedicht | poesia | стихотворение | şeir |
 | 1257 | song | N | chanson | cantus | ᾠδή (τραγούδι) | זֶמֶר | זְמָרָא | געזאַנג | Lied | canto | песня | mahnı |
 | 1258 | music | N | musique | mūsica | μουσική (μουσική) | נְגִינָה | זְמָרָא | מוזיק | Musik | musica | музыка | musiqi |
-| 1259 | lyre | N | lyre | lyra | λύρα (λύρα) | כִּנּוֹר | קַתְרוֹס | לירע | Leier | lira | лира | lira |
-| 1260 | flute | N | flûte | tībia | αὐλός (φλάουτο) | חָלִיל | מַשְׁרוֹקִיתָא | פֿלייט | Flöte | flauto | флейта | fleyta |
+| 1259 | university | N | université | ūniversitās | πανεπιστήμιον (πανεπιστήμιο) | אוּנִיבֶרְסִיטָה | בֵּית מִדְרָשָׁא | אוניווערסיטעט | Universität | università | университет | universitet |
+| 1260 | lesson (class) | N | leçon | lectiō | μάθημα (μάθημα) | שִׁעוּר | פִּרְקָא | לעקציע | Unterricht | lezione | урок | dərs |
 | 1261 | dance | N | danse | saltātiō | χορός (χορός) | מָחוֹל | חִנְגָּא | טאַנץ | Tanz | danza | танец | rəqs |
 | 1262 | theater | N | théâtre | theātrum | θέατρον (θέατρο) | תֵּאַטְרוֹן | תֵּיאַטְרוֹן | טעאַטער | Theater | teatro | театр | teatr |
 | 1263 | tragedy | N | tragédie | tragoedia | τραγῳδία (τραγωδία) | טְרָגֶדְיָה | תַּבְרָא | טראַגעדיע | Tragödie | tragedia | трагедия | faciə |
-| 1264 | comedy | N | comédie | cōmoedia | κωμῳδία (κωμωδία) | קוֹמֶדְיָה | בְּדִיחוּתָא | קאָמעדיע | Komödie | commedia | комедия | komediya |
+| 1264 | newspaper | N | journal | ācta diurna | ἐφημερίς (εφημερίδα) | עִתּוֹן | אִגַּרְתָּא | צייטונג | Zeitung | giornale | газета | qəzet |
 | 1265 | story | N | histoire | fābula | μῦθος (ιστορία) | סִפּוּר | מַעֲשֶׂה | מעשׂה | Geschichte | storia | рассказ | hekayə |
 | 1266 | myth | N | mythe | fābula | μῦθος (μύθος) | אַגָּדָה | אַגַּדְתָּא | מיטאָס | Mythos | mito | миф | mif |
 | 1267 | history | N | histoire | historia | ἱστορία (ιστορία) | דִּבְרֵי הַיָּמִים | תּוֹלְדָתָא | געשיכטע | Geschichte | storia | история | tarix |
@@ -1372,7 +1372,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1271 | statue | N | statue | statua | ἄγαλμα (άγαλμα) | פֶּסֶל | צַלְמָא | סטאַטוע | Statue | statua | статуя | heykəl |
 | 1272 | image | N | image | imāgō | εἰκών (εικόνα) | צֶלֶם | דְּמוּתָא | בילד | Bild | immagine | образ | surət |
 | 1273 | painting | N | peinture | pīctūra | γραφή (ζωγραφιά) | צִיּוּר | צִיּוּרָא | געמעל | Gemälde | pittura | живопись | rəsm |
-| 1274 | architecture | N | architecture | architectūra | ἀρχιτεκτονική (αρχιτεκτονική) | אַדְרִיכָלוּת | בִּנְיָנָא | אַרכיטעקטור | Architektur | architettura | архитектура | memarlıq |
+| 1274 | culture | N | culture | cultūra | παιδεία (πολιτισμός) | תַּרְבּוּת | תַּרְבִּיתָא | קולטור | Kultur | cultura | культура | mədəniyyət |
 | 1275 | school | N | école | schola | σχολή (σχολείο) | בֵּית מִדְרָשׁ | בֵּי מִדְרְשָׁא | שול | Schule | scuola | школа | məktəb |
 | 1276 | persuade | V | persuader | persuādeō | πείθω (πείθω) | פִּתָּה | פַּיֵּיס | איבערצײַגן | überzeugen | persuadere | убеждать | inandırmaq |
 | 1277 | argue | V | argumenter | disputō | διαλέγομαι (επιχειρηματολογώ) | הוֹכִיחַ | אֲדַיֵּין | טענהן | argumentieren | argomentare | спорить | mübahisə etmək |
@@ -1425,9 +1425,9 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1319 | laughter | N | rire | rīsus | γέλως (γέλιο) | שְׂחוֹק | חֻכָּא | געלעכטער | Lachen | riso | смех | gülüş |
 | 1320 | smile | N | sourire | subrīsus | μείδημα (χαμόγελο) | חִיּוּךְ | גּוּחְכָא | שמייכל | Lächeln | sorriso | улыбка | təbəssüm |
 | 1321 | pride | N | fierté | superbia | ὑπερηφανία (περηφάνια) | גַּאֲוָה | גֵּיוְתָנוּתָא | שטאָלץ | Stolz | orgoglio | гордость | qürur |
-| 1322 | arrogance | N | arrogance | arrogantia | ὕβρις (αλαζονεία) | זָדוֹן | רָמוּת רוּחָא | גאווה | Hochmut | arroganza | высокомерие | təkəbbür |
+| 1322 | wretched | Adj | misérable | miser | ἄθλιος (άθλιος) | אֻמְלָל | דָּוֵי | עלנט | elend | misero | несчастный | bədbəxt |
 | 1323 | humility | N | humilité | humilitās | ταπεινότης (ταπεινότητα) | עֲנָוָה | עַנְוְתָנוּתָא | עניוות | Demut | umiltà | смирение | təvazökarlıq |
-| 1324 | modesty | N | modestie | modestia | αἰδώς (σεμνότητα) | צְנִיעוּת | צְנִיעוּתָא | באַשיידנקייט | Bescheidenheit | modestia | скромность | sadəlik |
+| 1324 | famous | Adj | célèbre | clārus | ἔνδοξος (διάσημος) | מְפֻרְסָם | שְׁמִיהָא | באַרימט | berühmt | famoso | знаменитый | məşhur |
 | 1325 | shame | N | honte | pudor | αἰσχύνη (ντροπή) | בֹּשֶׁת | בְּהֵתָא | שאַנד | Scham | vergogna | стыд | utanc |
 | 1326 | remorse | N | remords | paenitentia | μεταμέλεια (τύψη) | חֲרָטָה | תְּוָהָא | חרטה | Reue | rimorso | раскаяние | peşmançılıq |
 | 1327 | envy | N | envie | invidia | φθόνος (φθόνος) | קִנְאָה | קִנְאָתָא | קנאה | Neid | invidia | зависть | həsəd |
@@ -1471,7 +1471,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1365 | weep | V | pleurer | flēre | κλαίω (κλαίω) | בָּכָה | בְּכָא | וויינען | weinen | piangere | плакать | ağlamaq |
 | 1366 | mourn | V | porter le deuil | lūgēre | πενθῶ (πενθώ) | אָבַל | אִתְאַבַּל | טרויערן | trauern | piangere in lutto | скорбеть | yas tutmaq |
 | 1367 | grieve | V | s'affliger | dolēre | λυποῦμαι (θλίβομαι) | עָצַב | דְּוָא | זיך צערן | sich grämen | addolorarsi | горевать | kədərlənmək |
-| 1368 | sigh | V | soupirer | suspīrāre | στενάζω (αναστενάζω) | נֶאֱנַח | אִתְאַנַּח | זיפֿצן | seufzen | sospirare | вздыхать | ah çəkmək |
+| 1368 | like (please) | V | plaire | placeō | ἀρέσκω (αρέσω) | מָצָא חֵן | שְׁפַר | געפעלן | gefallen | piacere | нравиться | xoşlamaq |
 | 1369 | desire | V | désirer | cupere | ἐπιθυμῶ (επιθυμώ) | חָפֵץ | צְבָא | באַגערן | begehren | desiderare | желать | arzulamaq |
 | 1370 | envy | V | envier | invidēre | φθονῶ (φθονώ) | קִנֵּא | קַנִּי | מקנא זיין | beneiden | invidiare | завидовать | həsəd aparmaq |
 | 1371 | pity | V | plaindre | miserērī | οἰκτίρω (λυπάμαι) | חָמַל | חָס | רחמנות האָבן | bemitleiden | compatire | жалеть | yazığı gəlmək |
@@ -1483,7 +1483,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1377 | honor | V | honorer | honōrāre | τιμῶ (τιμώ) | כִּבֵּד | יַקַּר | ערן | ehren | onorare | чтить | ehtiram etmək |
 | 1378 | insult | V | insulter | contumēliā afficere | ὑβρίζω (προσβάλλω) | חֵרֵף | חַסֵּד | באַליידיקן | beleidigen | insultare | оскорблять | təhqir etmək |
 | 1379 | mock | V | se moquer | irrīdēre | σκώπτω (κοροϊδεύω) | לָעַג | תַּלֵּל | חוזק מאַכן | spotten | schernire | насмехаться | ələ salmaq |
-| 1380 | flatter | V | flatter | adūlārī | κολακεύω (κολακεύω) | הֶחֱלִיק | שַׁדַּל | חנפֿענען | schmeicheln | adulare | льстить | yaltaqlanmaq |
+| 1380 | invite | V | inviter | invītō | καλέω (προσκαλώ) | הִזְמִין | זַמֵּן | איינלאַדן | einladen | invitare | приглашать | dəvət etmək |
 | 1381 | deceive | V | tromper | dēcipere | ἀπατῶ (εξαπατώ) | רִמָּה | רַמִּי | אָפּנאַרן | täuschen | ingannare | обманывать | aldatmaq |
 | 1382 | betray | V | trahir | prōdere | προδίδωμι (προδίδω) | בָּגַד | שַׁקַּר | פֿאַרראַטן | verraten | tradire | предавать | xəyanət etmək |
 | 1383 | obey | V | obéir | pārēre | πείθομαι (υπακούω) | שָׁמַע | קַבֵּל | פֿאָלגן | gehorchen | obbedire | слушаться | itaət etmək |
@@ -1514,15 +1514,15 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1403 | evil | Adj | méchant | prāvus | πονηρός (κακός) | רָע | בִּישׁ | בייז | böse | malvagio | злой | şər |
 | 1404 | great | Adj | grand | magnus | μέγας (μεγάλος) | גָּדוֹל | רַב | גרויס | groß | grande | великий | böyük |
 | 1405 | small | Adj | petit | parvus | μικρός (μικρός) | קָטָן | זְעֵיר | קליין | klein | piccolo | маленький | kiçik |
-| 1406 | large | Adj | grand | amplus | μέγας (μεγάλος) | רָחָב | רַב | גרויס | groß | grande | большой | iri |
-| 1407 | tiny | Adj | minuscule | exiguus | σμικρός (μικροσκοπικός) | זְעִיר | זְעֵירָא | פּיצל | winzig | minuscolo | крошечный | xırda |
+| 1406 | other | Adj | autre | alius | ἄλλος (άλλος) | אַחֵר | אָחֳרָן | אַנדער | ander | altro | другой | başqa |
+| 1407 | same | Adj | même | īdem | αὐτός (ίδιος) | אוֹתוֹ | הַהוּא | זעלביק | gleich | stesso | тот же | eyni |
 | 1408 | tall | Adj | grand | prōcērus | ὑψηλός (ψηλός) | גָּבֹהַּ | רָם | הויך | hoch | alto | высокий | hündür |
 | 1409 | short | Adj | court | brevis | βραχύς (κοντός) | קָצָר | קְצִיר | קורץ | kurz | corto | короткий | qısa |
 | 1410 | long | Adj | long | longus | μακρός (μακρύς) | אָרֹךְ | אֲרִיךְ | לאַנג | lang | lungo | длинный | uzun |
 | 1411 | wide | Adj | large | lātus | εὐρύς (πλατύς) | רָחָב | פְּתֵי | ברייט | breit | largo | широкий | enli |
 | 1412 | narrow | Adj | étroit | angustus | στενός (στενός) | צַר | עֲקִיק | שמאָל | eng | stretto | узкий | dar |
 | 1413 | deep | Adj | profond | profundus | βαθύς (βαθύς) | עָמֹק | עַמִּיק | טיף | tief | profondo | глубокий | dərin |
-| 1414 | shallow | Adj | peu profond | vadōsus | βραχύς (ρηχός) | רָדוּד | רְדִיד | פּלאַך | flach | poco profondo | мелкий | dayaz |
+| 1414 | ready | Adj | prêt | parātus | ἕτοιμος (έτοιμος) | מוּכָן | עֲתִיד | גרייט | bereit | pronto | готовый | hazır |
 | 1415 | high | Adj | haut | altus | ὑψηλός (υψηλός) | גָּבֹהַּ | עִלָּי | הויך | hoch | alto | высокий | uca |
 | 1416 | low | Adj | bas | humilis | ταπεινός (χαμηλός) | שָׁפָל | שְׁפַל | נידעריק | niedrig | basso | низкий | alçaq |
 | 1417 | thick | Adj | épais | crassus | παχύς (παχύς) | עָבֶה | עֲבֵי | דיק | dick | spesso | толстый | qalın |
@@ -1531,21 +1531,21 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1420 | light (weight) | Adj | léger | levis | κοῦφος (ελαφρύς) | קַל | קַלִּיל | לייכט | leicht | leggero | лёгкий | yüngül |
 | 1421 | strong | Adj | fort | fortis | ἰσχυρός (δυνατός) | חָזָק | תַּקִּיף | שטאַרק | stark | forte | сильный | güclü |
 | 1422 | weak | Adj | faible | dēbilis | ἀσθενής (αδύναμος) | חַלָּשׁ | חַלָּשׁ | שוואַך | schwach | debole | слабый | zəif |
-| 1423 | mighty | Adj | puissant | potēns | κρατερός (πανίσχυρος) | גִּבּוֹר | גִּבָּר | מעכטיק | mächtig | potente | могучий | qüdrətli |
+| 1423 | alone | Adj | seul | sōlus | μόνος (μόνος) | לְבַד | בִּלְחוֹד | אַליין | allein | solo | одинокий | tək |
 | 1424 | hard | Adj | dur | dūrus | σκληρός (σκληρός) | קָשֶׁה | קְשֵׁי | האַרט | hart | duro | твёрдый | bərk |
 | 1425 | soft | Adj | mou | mollis | μαλακός (μαλακός) | רַךְ | רַכִּיךְ | ווייך | weich | morbido | мягкий | yumşaq |
 | 1426 | sharp | Adj | tranchant | acūtus | ὀξύς (κοφτερός) | חַד | חֲרִיף | שאַרף | scharf | affilato | острый | iti |
-| 1427 | dull | Adj | émoussé | hebes | ἀμβλύς (αμβλύς) | קֵהֶה | קְהֵי | טעמפּ | stumpf | smussato | тупой | küt |
+| 1427 | cheap | Adj | bon marché | vīlis | εὐτελής (φθηνός) | זוֹל | זִיל | ביליק | billig | economico | дешёвый | ucuz |
 | 1428 | rough | Adj | rugueux | asper | τραχύς (τραχύς) | מְחֻסְפָּס | קְשֵׁי | גראָב | rau | ruvido | шершавый | kələ-kötür |
 | 1429 | smooth | Adj | lisse | lēvis | λεῖος (λείος) | חָלָק | שְׁעִיעַ | גלאַט | glatt | liscio | гладкий | hamar |
 | 1430 | straight | Adj | droit | rēctus | εὐθύς (ίσιος) | יָשָׁר | תְּרִיץ | גלייך | gerade | dritto | прямой | düz |
-| 1431 | crooked | Adj | tordu | curvus | σκολιός (στραβός) | עִקֵּשׁ | עֲקִים | קרום | krumm | storto | кривой | əyri |
+| 1431 | expensive | Adj | cher | cārus | πολυτελής (ακριβός) | יָקָר | יַקִּיר | טייער | teuer | costoso | дорогой | bahalı |
 | 1432 | round | Adj | rond | rotundus | στρογγύλος (στρογγυλός) | עָגֹל | סְגַלְגַּל | קיילעכדיק | rund | rotondo | круглый | yumru |
 | 1433 | flat | Adj | plat | plānus | ἐπίπεδος (επίπεδος) | שָׁטוּחַ | שְׁטִיחַ | פּלאַך | flach | piatto | плоский | yastı |
 | 1434 | full | Adj | plein | plēnus | πλήρης (γεμάτος) | מָלֵא | מְלֵי | פול | voll | pieno | полный | dolu |
 | 1435 | empty | Adj | vide | vacuus | κενός (άδειος) | רֵיק | רֵיקָן | ליידיק | leer | vuoto | пустой | boş |
 | 1436 | whole | Adj | entier | tōtus | ὅλος (ολόκληρος) | שָׁלֵם | שְׁלִים | גאַנץ | ganz | intero | целый | bütöv |
-| 1437 | complete | Adj | complet | perfectus | τέλειος (πλήρης) | תָּמִים | גְּמִיר | פולשטענדיק | vollständig | completo | полный | tam |
+| 1437 | middle | Adj | moyen | medius | μέσος (μεσαίος) | תִּיכוֹן | מְצִיעָא | מיטעל | mittlerer | medio | средний | orta |
 | 1438 | broken | Adj | cassé | frāctus | κατεαγώς (σπασμένος) | שָׁבוּר | תְּבִיר | צעבראָכן | zerbrochen | rotto | сломанный | qırıq |
 | 1439 | open | Adj | ouvert | apertus | ἀνεῳγμένος (ανοιχτός) | פָּתוּחַ | פְּתִיחַ | אָפן | offen | aperto | открытый | açıq |
 | 1440 | closed | Adj | fermé | clausus | κεκλεισμένος (κλειστός) | סָגוּר | אֲחִיד | פאַרמאַכט | geschlossen | chiuso | закрытый | qapalı |
@@ -1559,7 +1559,7 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1448 | outer | Adj | extérieur | exterior | ἐξώτερος (εξωτερικός) | חִיצוֹן | בָּרָאָה | אויסערלעך | äußer | esterno | внешний | xarici |
 | 1449 | hot | Adj | chaud | calidus | θερμός (ζεστός) | חַם | חַמִּים | הייס | heiß | caldo | горячий | isti |
 | 1450 | warm | Adj | tiède | tepidus | ἀλεεινός (ζεστός) | חָמִים | פְּשִׁיר | וואַרעם | warm | tiepido | тёплый | ilıq |
-| 1451 | cool | Adj | frais | frīgidulus | ψυχρός (δροσερός) | קָרִיר | קְרִיר | קיל | kühl | fresco | прохладный | sərin |
+| 1451 | huge | Adj | énorme | ingēns | πελώριος (τεράστιος) | עֲנָקִי | סַגִּיא | ריזיק | riesig | enorme | огромный | nəhəng |
 | 1452 | cold | Adj | froid | frīgidus | ψυχρός (κρύος) | קַר | קַרִּיר | קאַלט | kalt | freddo | холодный | soyuq |
 | 1453 | dry | Adj | sec | siccus | ξηρός (ξερός) | יָבֵשׁ | יַבִּישׁ | טרוקן | trocken | secco | сухой | quru |
 | 1454 | wet | Adj | mouillé | ūmidus | ὑγρός (υγρός) | רָטֹב | רְטִיב | נאַס | nass | bagnato | мокрый | yaş |
@@ -1569,12 +1569,12 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1458 | quiet | Adj | silencieux | quiētus | ἥσυχος (ήσυχος) | שָׁקֵט | שְׁתִיק | שטיל | leise | silenzioso | тихий | sakit |
 | 1459 | sweet | Adj | doux | dulcis | γλυκύς (γλυκός) | מָתוֹק | חֲלֵי | זיס | süß | dolce | сладкий | şirin |
 | 1460 | bitter | Adj | amer | amārus | πικρός (πικρός) | מַר | מְרִיר | ביטער | bitter | amaro | горький | acı |
-| 1461 | sour | Adj | acide | acidus | ὀξύς (ξινός) | חָמוּץ | חֲמִיץ | זויער | sauer | aspro | кислый | turş |
-| 1462 | salty | Adj | salé | salsus | ἁλμυρός (αλμυρός) | מָלוּחַ | מְלִיחַ | זאַלציק | salzig | salato | солёный | duzlu |
+| 1461 | ugly | Adj | laid | turpis | αἰσχρός (άσχημος) | מְכֹעָר | כְּעִיר | מיאוס | hässlich | brutto | некрасивый | çirkin |
+| 1462 | fast (quick) | Adj | rapide | celer | ταχύς (γρήγορος) | מָהִיר | קַלִּיל | שנעל | schnell | veloce | быстрый | sürətli |
 | 1463 | fresh | Adj | frais | recēns | νεαρός (φρέσκος) | טָרִי | רְטִיב | פריש | frisch | fresco | свежий | təzə |
-| 1464 | rotten | Adj | pourri | putris | σαπρός (σάπιος) | רָקוּב | סְרֵי | פויל | faul | marcio | гнилой | çürük |
-| 1465 | ripe | Adj | mûr | mātūrus | πέπων (ώριμος) | בָּשֵׁל | בְּשִׁיל | צייטיק | reif | maturo | спелый | yetişmiş |
-| 1466 | raw | Adj | cru | crūdus | ὠμός (ωμός) | נָא | פְּגִים | רוי | roh | crudo | сырой | çiy |
+| 1464 | slow | Adj | lent | tardus | βραδύς (αργός) | אִטִּי | מְתִין | פּאַמעלעך | langsam | lento | медленный | yavaş |
+| 1465 | necessary | Adj | nécessaire | necessārius | ἀναγκαῖος (αναγκαίος) | הֶכְרֵחִי | צְרִיךְ | נויטיק | notwendig | necessario | необходимый | zəruri |
+| 1466 | possible | Adj | possible | possibilis | δυνατός (δυνατός) | אֶפְשָׁרִי | אֶפְשָׁר | מעגלעך | möglich | possibile | возможный | mümkün |
 | 1467 | white | Adj | blanc | albus | λευκός (λευκός) | לָבָן | חִוָּר | ווייס | weiß | bianco | белый | ağ |
 | 1468 | black | Adj | noir | niger | μέλας (μαύρος) | שָׁחֹר | אוּכָּם | שוואַרץ | schwarz | nero | чёрный | qara |
 | 1469 | red | Adj | rouge | ruber | ἐρυθρός (κόκκινος) | אָדֹם | סוּמָּק | רויט | rot | rosso | красный | qırmızı |
@@ -1582,9 +1582,9 @@ A cross-sectional core vocabulary of **1,500 high-frequency Nouns, Adjectives, a
 | 1471 | green | Adj | vert | viridis | χλωρός (πράσινος) | יָרֹק | יְרוֹק | גרין | grün | verde | зелёный | yaşıl |
 | 1472 | yellow | Adj | jaune | flāvus | ξανθός (κίτρινος) | צָהֹב | יְרוֹקָא | געל | gelb | giallo | жёлтый | sarı |
 | 1473 | purple | Adj | pourpre | purpureus | πορφύρεος (μωβ) | אַרְגָּמָן | אַרְגְּוָן | פּורפּל | purpurn | viola | пурпурный | bənövşəyi |
-| 1474 | scarlet | Adj | écarlate | coccineus | κόκκινος (άλικος) | שָׁנִי | זְהוֹרִית | שאַרלאַך | scharlachrot | scarlatto | алый | al |
-| 1475 | golden | Adj | doré | aureus | χρύσεος (χρυσός) | זָהֹב | דְּהָבָא | גאָלדן | golden | dorato | золотой | qızılı |
-| 1476 | silver | Adj | argenté | argenteus | ἀργύρεος (ασημένιος) | כָּסוּף | כַּסְפָּא | זילבערן | silbern | argenteo | серебряный | gümüşü |
+| 1474 | common | Adj | commun | commūnis | κοινός (κοινός) | מְשֻׁתָּף | גַּוָּאָה | געמיינזאַם | gemeinsam | comune | общий | ümumi |
+| 1475 | remaining | Adj | restant | reliquus | λοιπός (υπόλοιπος) | נוֹתָר | שְׁאָרָא | איבעריק | übrig | rimanente | оставшийся | qalan |
+| 1476 | beautiful | Adj | beau | pulcher | καλός (όμορφος) | יָפֶה | שַׁפִּיר | שיין | schön | bello | красивый | gözəl |
 | 1477 | pure | Adj | pur | pūrus | καθαρός (αγνός) | טָהוֹר | דְּכֵי | ריין | rein | puro | чистый | saf |
 | 1478 | clean | Adj | propre | mundus | καθαρός (καθαρός) | נָקִי | נְקֵי | זויבער | sauber | pulito | чистый | təmiz |
 | 1479 | dirty | Adj | sale | sordidus | ῥυπαρός (βρώμικος) | טָמֵא | מְסָאָב | שמוציק | schmutzig | sporco | грязный | çirkli |
